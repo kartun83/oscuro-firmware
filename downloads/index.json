@@ -906,7 +906,477 @@
   "size": 52407,
   "sha256": "c4e66fb3d20532a98c937a92b7e81b31cb58d03e941ad6061ce3c70e7e3d3a46"
  },
+ "versions": [
+  {
+   "build": "0.84.64",
+   "variant": "viroid-ti-rack",
+   "board": "app",
+   "file": "versions/0.84.64/oscuro-viroid-ti-rack-app-0.84.64.bin",
+   "size": 639884,
+   "sha256": "97732e5990a10193f45b860967d52001fa2cdcaba535672774bafa8a2cc14059"
+  },
+  {
+   "build": "0.84.9",
+   "variant": "viroid-ti-rack",
+   "board": "elite",
+   "file": "versions/0.84.9/oscuro-viroid-ti-rack-elite-0.84.9.fwsc",
+   "size": 705236,
+   "sha256": "9486d62475b77c45dc393840988bcbececcd330d8671a169332cb3eed8fab2c3"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "daw",
+   "board": "app",
+   "file": "versions/0.87.0/oscuro-daw-app-0.87.0.bin",
+   "size": 625672,
+   "sha256": "06cc2758d089b5fbb83f2d6c7b79bb7c17e92b7ae2795554dd79d78d699794c1"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "daw",
+   "board": "elite",
+   "file": "versions/0.87.0/oscuro-daw-elite-0.87.0.fwsc",
+   "size": 1305108,
+   "sha256": "1ef93f59e3a88ec3df605b746c09661bddc1b6249f99c12e8b500551c0436ebb"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "retrowave",
+   "board": "app",
+   "file": "versions/0.87.0/oscuro-retrowave-app-0.87.0.bin",
+   "size": 649176,
+   "sha256": "4482749eae2d42da9cf876663307bf350b7f3fe369b1240527ad466b5c735a12"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "retrowave",
+   "board": "elite",
+   "file": "versions/0.87.0/oscuro-retrowave-elite-0.87.0.fwsc",
+   "size": 1329684,
+   "sha256": "e8cf9a9bdce1dd6d7ba8856261c393c307a23fd22037fb09858bd758a17eaf7a"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "viroid-ti-rack",
+   "board": "app",
+   "file": "versions/0.87.0/oscuro-viroid-ti-rack-app-0.87.0.bin",
+   "size": 670500,
+   "sha256": "997bd045b6b81547d3ccfe640bcc23254e6da3862f27255b38186eb7f9960ae9"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "viroid-ti-rack",
+   "board": "elite",
+   "file": "versions/0.87.0/oscuro-viroid-ti-rack-elite-0.87.0.fwsc",
+   "size": 1350420,
+   "sha256": "730e9fe5834088d2b657bc5dba1e33c1ae4249f4c659f127c6be9cdb25e122be"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "viroid-ti-rack-fm1",
+   "board": "app",
+   "file": "versions/0.87.0/oscuro-viroid-ti-rack-fm1-app-0.87.0.bin",
+   "size": 675492,
+   "sha256": "37e7f6824b158e6ed654b0ce5d722e06784b939c1773e5ff107fa6cc436a24c9"
+  },
+  {
+   "build": "0.87.0",
+   "variant": "viroid-ti-rack-fm1",
+   "board": "elite",
+   "file": "versions/0.87.0/oscuro-viroid-ti-rack-fm1-0.87.0.fwsc",
+   "size": 1534996,
+   "sha256": "878598aac8c9b44377ed44b49b3d439f450c8ae5fb5fe93fab38b782e5e15790"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "daw",
+   "board": "app",
+   "file": "versions/0.88.0/oscuro-daw-app-0.88.0.bin",
+   "size": 633056,
+   "sha256": "04299021d161d717ad1e30ac8c195285ad275814d65d68977a7419fcfaf1309e"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "daw",
+   "board": "elite",
+   "file": "versions/0.88.0/oscuro-daw-elite-0.88.0.fwsc",
+   "size": 1313300,
+   "sha256": "11e10269d4b4737059300cec9bd77df20197e817f409b24b356af7e3ab43699f"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "daw-bluetooth",
+   "board": "app",
+   "file": "versions/0.88.0/oscuro-daw-bluetooth-app-0.88.0.bin",
+   "size": 673112,
+   "sha256": "e93ebdafc0d0b611366f955834aac38c958caf1cf8a3c2ae69f6782b90245863"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "daw-bluetooth",
+   "board": "elite",
+   "file": "versions/0.88.0/oscuro-daw-bluetooth-elite-0.88.0.fwsc",
+   "size": 1354516,
+   "sha256": "f0e75b175f4f32576f095132cfa408527e3532103b7d2944b23f5c6db8c22343"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "phosphor",
+   "board": "app",
+   "file": "versions/0.88.0/oscuro-phosphor-app-0.88.0.bin",
+   "size": 669032,
+   "sha256": "f935faee5f0ee3986d71c077d0593cfbab9d11ff39a9a06b6df3839b9bee6315"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "phosphor",
+   "board": "elite",
+   "file": "versions/0.88.0/oscuro-phosphor-elite-0.88.0.fwsc",
+   "size": 1350420,
+   "sha256": "4b994695f3c3388ba8973eb9549c0f73379f6f6e601b4dad0f8f363f876a594b"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "tympanika",
+   "board": "app",
+   "file": "versions/0.88.0/oscuro-tympanika-app-0.88.0.bin",
+   "size": 608712,
+   "sha256": "b963104d45cb323610c7738269d7559c273bd24926ddda86eab9c0a0c9d6f4e4"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "tympanika",
+   "board": "elite",
+   "file": "versions/0.88.0/oscuro-tympanika-elite-0.88.0.fwsc",
+   "size": 1305108,
+   "sha256": "699c18dded27c2701828903b6bcbdfee9ee81cc9c79aed288a21e5459f3079c3"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "viroid-ti-rack",
+   "board": "app",
+   "file": "versions/0.88.0/oscuro-viroid-ti-rack-app-0.88.0.bin",
+   "size": 679612,
+   "sha256": "d8b8e90b636b23a0de95a81cd02c0d4bc6c4139bf844f5e054aba9b39ec43e79"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "viroid-ti-rack",
+   "board": "elite",
+   "file": "versions/0.88.0/oscuro-viroid-ti-rack-elite-0.88.0.fwsc",
+   "size": 1362708,
+   "sha256": "dd177a7dca3c16923fec88e223089bacc3bfae0b1dca0ba4efd39d988ac51e4f"
+  },
+  {
+   "build": "0.88.0",
+   "variant": "viroid-ti-rack-fm1",
+   "board": "elite",
+   "file": "versions/0.88.0/oscuro-viroid-ti-rack-fm1-0.88.0.fwsc",
+   "size": 1534996,
+   "sha256": "0ad2810cc7b89de2a1f27799c332e070a4142706b6b00326db7bfea090f868d2"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "daw",
+   "board": "app",
+   "file": "versions/0.89.0/oscuro-daw-app-0.89.0.bin",
+   "size": 636536,
+   "sha256": "e988ddb4ba07984a81b8ffc9a3109e7607e575c94bba07eb47faac0bbb212bb4"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "daw",
+   "board": "elite",
+   "file": "versions/0.89.0/oscuro-daw-elite-0.89.0.fwsc",
+   "size": 1317396,
+   "sha256": "6e525f5f89dc5410b50451d8bcf23aa7deccdbe71cd509393a110e34144606ce"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "daw-bluetooth",
+   "board": "app",
+   "file": "versions/0.89.0/oscuro-daw-bluetooth-app-0.89.0.bin",
+   "size": 676440,
+   "sha256": "924d19e5f57704a369ad6939499079303716b0d7ced4aecd101cc70a449a1e0e"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "daw-bluetooth",
+   "board": "elite",
+   "file": "versions/0.89.0/oscuro-daw-bluetooth-elite-0.89.0.fwsc",
+   "size": 1358612,
+   "sha256": "6637bfd8a88e4c384c80f9a0219525515c6407769723a5e23973ce020a5ec71c"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "phosphor",
+   "board": "app",
+   "file": "versions/0.89.0/oscuro-phosphor-app-0.89.0.bin",
+   "size": 673520,
+   "sha256": "45a6fa2a5e717aaaef52d6484cb4c6da99991608cce202358c9b6b5fc0f02427"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "phosphor",
+   "board": "elite",
+   "file": "versions/0.89.0/oscuro-phosphor-elite-0.89.0.fwsc",
+   "size": 1354516,
+   "sha256": "6ad51bc1aeb42ac4008831459d86cbe2cf7212ad1c7428a15641fbc2932e3606"
+  },
+  {
+   "build": "0.89.2",
+   "variant": "retrowave",
+   "board": "app",
+   "file": "versions/0.89.2/oscuro-retrowave-app-0.89.2.bin",
+   "size": 660636,
+   "sha256": "c907ec80ea88ff9f416685463fb4960e4495e1c82fe333d2570fc48dfebaee0d"
+  },
+  {
+   "build": "0.89.2",
+   "variant": "retrowave",
+   "board": "elite",
+   "file": "versions/0.89.2/oscuro-retrowave-elite-0.89.2.fwsc",
+   "size": 1342228,
+   "sha256": "e8a88c8ac35c21b2f8fba43138d8c17b30c0c9f468dbd82e0984ce206ab11b28"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "tympanika",
+   "board": "app",
+   "file": "versions/0.89.0/oscuro-tympanika-app-0.89.0.bin",
+   "size": 612352,
+   "sha256": "86f4ee0238d5c067d9c044ead331e8f523b2bab59038469d7696d9033ff5ede5"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "tympanika",
+   "board": "elite",
+   "file": "versions/0.89.0/oscuro-tympanika-elite-0.89.0.fwsc",
+   "size": 1305108,
+   "sha256": "652ffbe8ee9c748673c15cbd45d2933edd5429697c5ffc560fbf141b3462f0dc"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "viroid-ti-rack",
+   "board": "app",
+   "file": "versions/0.89.0/oscuro-viroid-ti-rack-app-0.89.0.bin",
+   "size": 691004,
+   "sha256": "bd905c4f98281d757c90a2d19e21d03beeeedb1662d762f9869c80c6e7ceccba"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "viroid-ti-rack",
+   "board": "elite",
+   "file": "versions/0.89.0/oscuro-viroid-ti-rack-elite-0.89.0.fwsc",
+   "size": 1370900,
+   "sha256": "5681cde490debec7bf63a8641a85460d5eba2131754081a1fe02463f2df192d9"
+  },
+  {
+   "build": "0.89.0",
+   "variant": "viroid-ti-rack-fm1",
+   "board": "elite",
+   "file": "versions/0.89.0/oscuro-viroid-ti-rack-fm1-0.89.0.fwsc",
+   "size": 1534996,
+   "sha256": "d0418535d85b43a95a728e6aad8700d865104fb268d35ac9c4b52b7477e5c0dc"
+  },
+  {
+   "build": "0.90.10",
+   "variant": "daw-bluetooth",
+   "board": "app",
+   "file": "versions/0.90.10/oscuro-daw-bluetooth-app-0.90.10.bin",
+   "size": 686744,
+   "sha256": "a2c18fc349355ebb0736eb154bd94d2dddd84582f42bd506a42c8eb0020c1c93"
+  },
+  {
+   "build": "0.90.10",
+   "variant": "daw-bluetooth",
+   "board": "elite",
+   "file": "versions/0.90.10/oscuro-daw-bluetooth-elite-0.90.10.fwsc",
+   "size": 1366804,
+   "sha256": "d04b2ec73517175717f5c930ace0afbd62e9051afce9dd66cbe579de761e08fb"
+  },
+  {
+   "build": "0.90.10",
+   "variant": "daw-bluetooth",
+   "board": "pro",
+   "file": "versions/0.90.10/oscuro-daw-bluetooth-pro-0.90.10.fwsc",
+   "size": 1366804,
+   "sha256": "cbc72b45e8e3ca3ee9142682b12f7261486a45b01682de4cd47fc133f79bdcf8"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "daw-bluetooth",
+   "board": "app",
+   "file": "versions/0.91.37/oscuro-daw-bluetooth-app-0.91.37.bin",
+   "size": 669880,
+   "sha256": "fb3a1a09960a15cc66f6f881efeec2ce8c50c9de6b96326b7b630153342f614b"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "daw-bluetooth",
+   "board": "elite",
+   "file": "versions/0.91.37/oscuro-daw-bluetooth-elite-0.91.37.fwsc",
+   "size": 1351444,
+   "sha256": "94acc04cfa6ad7c444c82ab0d8e37dfae6469acb61d41abc9aecd3a10d76f9c1"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "daw-bluetooth",
+   "board": "pro",
+   "file": "versions/0.91.37/oscuro-daw-bluetooth-pro-0.91.37.fwsc",
+   "size": 1351444,
+   "sha256": "600ea51fe480b9381185f5e4957189ffb6d2df568b262b9bef4bf1d677871491"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "phosphor",
+   "board": "app",
+   "file": "versions/0.91.37/oscuro-phosphor-app-0.91.37.bin",
+   "size": 663200,
+   "sha256": "897170ffba8f512d0e9d7f50e6b173461af61a45cdd5265a186a0f96b5e1af36"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "phosphor",
+   "board": "elite",
+   "file": "versions/0.91.37/oscuro-phosphor-elite-0.91.37.fwsc",
+   "size": 1347348,
+   "sha256": "3caff3a5a40855364f0abda3ece1aaa102b1effd28186e7f9195218c2a6b2869"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "phosphor",
+   "board": "pro",
+   "file": "versions/0.91.37/oscuro-phosphor-pro-0.91.37.fwsc",
+   "size": 1347348,
+   "sha256": "a2d256562863dc67c883d2851dd9dd56dca7101b457581a05e8a2ab68691239e"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "retrowave",
+   "board": "app",
+   "file": "versions/0.91.37/oscuro-retrowave-app-0.91.37.bin",
+   "size": 648724,
+   "sha256": "0b401481912af423bc335d5ec84db882c33c0ce9c465a26b573ae6d2bdbca5c9"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "retrowave",
+   "board": "elite",
+   "file": "versions/0.91.37/oscuro-retrowave-elite-0.91.37.fwsc",
+   "size": 1330964,
+   "sha256": "36b8246b9ac61ddd531a15ff130f97cd4e2c775a7ecb55224931886b9b1001bb"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "retrowave",
+   "board": "pro",
+   "file": "versions/0.91.37/oscuro-retrowave-pro-0.91.37.fwsc",
+   "size": 1330964,
+   "sha256": "7de29ef933ec7bccfaf4e5b8152b72aa6c75d35c15402a35111e8e04bc4fce5a"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "tympanika",
+   "board": "app",
+   "file": "versions/0.91.37/oscuro-tympanika-app-0.91.37.bin",
+   "size": 603980,
+   "sha256": "065e0c940b719e35bc9b64b1e6f8587e386251276c81dc83fe544c1e608670e8"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "tympanika",
+   "board": "elite",
+   "file": "versions/0.91.37/oscuro-tympanika-elite-0.91.37.fwsc",
+   "size": 1306388,
+   "sha256": "4ef44ec70151a77d786825a63b1abe58adf89fc4644fb1bb8079eada79a41cd6"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "tympanika",
+   "board": "pro",
+   "file": "versions/0.91.37/oscuro-tympanika-pro-0.91.37.fwsc",
+   "size": 1306388,
+   "sha256": "9bb48fcbe590e048a74edd852aa0c5342dc8a2941577f245e09f72d4f0ea6be9"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "viroid-ti-rack",
+   "board": "app",
+   "file": "versions/0.91.37/oscuro-viroid-ti-rack-app-0.91.37.bin",
+   "size": 682968,
+   "sha256": "9b7d052ad3a50bae7751a02a802f9eebeb77ffe0bdc8545587cf62f3c0b0e92d"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "viroid-ti-rack",
+   "board": "elite",
+   "file": "versions/0.91.37/oscuro-viroid-ti-rack-elite-0.91.37.fwsc",
+   "size": 1363732,
+   "sha256": "79365d8553a3c562e6f6111bedbf3629daa50ddb0e1b274b08c61f96e50b2579"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "viroid-ti-rack",
+   "board": "pro",
+   "file": "versions/0.91.37/oscuro-viroid-ti-rack-pro-0.91.37.fwsc",
+   "size": 1363732,
+   "sha256": "a84661abf5ae5d6e3a47f1185382b47eb53cec678cef45d0c20b050b6c3599fb"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "viroid-ti-rack-fm1",
+   "board": "app",
+   "file": "versions/0.91.37/oscuro-viroid-ti-rack-fm1-app-0.91.37.bin",
+   "size": 677612,
+   "sha256": "dfb2d36f82f87e40d58f580b4415bcacfcdf393badd20d3a3d301f916a6220f0"
+  },
+  {
+   "build": "0.91.37",
+   "variant": "viroid-ti-rack-fm1",
+   "board": "elite",
+   "file": "versions/0.91.37/oscuro-viroid-ti-rack-fm1-0.91.37.fwsc",
+   "size": 1535508,
+   "sha256": "212cc2a7cf9882b2ac0c8343366aabf06c7a95549d12c76973717c18ddb1de08"
+  }
+ ],
  "stable": {
+  "viroid-ti-rack-elite": {
+   "file": "latest/oscuro-viroid-ti-rack-elite.fwsc",
+   "size": 1363732,
+   "sha256": "79365d8553a3c562e6f6111bedbf3629daa50ddb0e1b274b08c61f96e50b2579",
+   "build": "0.91.37"
+  },
+  "viroid-ti-rack-pro": {
+   "file": "latest/oscuro-viroid-ti-rack-pro.fwsc",
+   "size": 1363732,
+   "sha256": "a84661abf5ae5d6e3a47f1185382b47eb53cec678cef45d0c20b050b6c3599fb",
+   "build": "0.91.37"
+  },
+  "viroid-ti-rack-app": {
+   "file": "latest/oscuro-viroid-ti-rack-app.bin",
+   "size": 682968,
+   "sha256": "9b7d052ad3a50bae7751a02a802f9eebeb77ffe0bdc8545587cf62f3c0b0e92d",
+   "build": "0.91.37"
+  },
+  "retrowave-elite": {
+   "file": "latest/oscuro-retrowave-elite.fwsc",
+   "size": 1330964,
+   "sha256": "36b8246b9ac61ddd531a15ff130f97cd4e2c775a7ecb55224931886b9b1001bb",
+   "build": "0.91.37"
+  },
+  "retrowave-pro": {
+   "file": "latest/oscuro-retrowave-pro.fwsc",
+   "size": 1330964,
+   "sha256": "7de29ef933ec7bccfaf4e5b8152b72aa6c75d35c15402a35111e8e04bc4fce5a",
+   "build": "0.91.37"
+  },
+  "retrowave-app": {
+   "file": "latest/oscuro-retrowave-app.bin",
+   "size": 648724,
+   "sha256": "0b401481912af423bc335d5ec84db882c33c0ce9c465a26b573ae6d2bdbca5c9",
+   "build": "0.91.37"
+  },
   "daw-bluetooth-elite": {
    "file": "latest/oscuro-daw-bluetooth-elite.fwsc",
    "size": 1351444,
@@ -923,6 +1393,54 @@
    "file": "latest/oscuro-daw-bluetooth-app.bin",
    "size": 669880,
    "sha256": "fb3a1a09960a15cc66f6f881efeec2ce8c50c9de6b96326b7b630153342f614b",
+   "build": "0.91.37"
+  },
+  "phosphor-elite": {
+   "file": "latest/oscuro-phosphor-elite.fwsc",
+   "size": 1347348,
+   "sha256": "3caff3a5a40855364f0abda3ece1aaa102b1effd28186e7f9195218c2a6b2869",
+   "build": "0.91.37"
+  },
+  "phosphor-pro": {
+   "file": "latest/oscuro-phosphor-pro.fwsc",
+   "size": 1347348,
+   "sha256": "a2d256562863dc67c883d2851dd9dd56dca7101b457581a05e8a2ab68691239e",
+   "build": "0.91.37"
+  },
+  "phosphor-app": {
+   "file": "latest/oscuro-phosphor-app.bin",
+   "size": 663200,
+   "sha256": "897170ffba8f512d0e9d7f50e6b173461af61a45cdd5265a186a0f96b5e1af36",
+   "build": "0.91.37"
+  },
+  "tympanika-elite": {
+   "file": "latest/oscuro-tympanika-elite.fwsc",
+   "size": 1306388,
+   "sha256": "4ef44ec70151a77d786825a63b1abe58adf89fc4644fb1bb8079eada79a41cd6",
+   "build": "0.91.37"
+  },
+  "tympanika-pro": {
+   "file": "latest/oscuro-tympanika-pro.fwsc",
+   "size": 1306388,
+   "sha256": "9bb48fcbe590e048a74edd852aa0c5342dc8a2941577f245e09f72d4f0ea6be9",
+   "build": "0.91.37"
+  },
+  "tympanika-app": {
+   "file": "latest/oscuro-tympanika-app.bin",
+   "size": 603980,
+   "sha256": "065e0c940b719e35bc9b64b1e6f8587e386251276c81dc83fe544c1e608670e8",
+   "build": "0.91.37"
+  },
+  "viroid-ti-rack-fm1-elite": {
+   "file": "latest/oscuro-viroid-ti-rack-fm1.fwsc",
+   "size": 1535508,
+   "sha256": "212cc2a7cf9882b2ac0c8343366aabf06c7a95549d12c76973717c18ddb1de08",
+   "build": "0.91.37"
+  },
+  "viroid-ti-rack-fm1-app": {
+   "file": "latest/oscuro-viroid-ti-rack-fm1-app.bin",
+   "size": 677612,
+   "sha256": "dfb2d36f82f87e40d58f580b4415bcacfcdf393badd20d3a3d301f916a6220f0",
    "build": "0.91.37"
   },
   "script-bitwig": {
