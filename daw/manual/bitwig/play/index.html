@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play, Produce and clip tools · Oscuro DAW manual</title>
+<meta name="description" content="The pads have two modes. Produce is for building a track: select, mute and arm tracks, program steps, edit clips. Play is for performing: pad bank B becomes an 8 × 2 grid of launcher clips. Everything else in this manual describes Produce unless it says Play.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Play, Produce and clip tools · Oscuro DAW manual">
+<meta property="og:description" content="The pads have two modes. Produce is for building a track: select, mute and arm tracks, program steps, edit clips. Play is for performing: pad bank B becomes an 8 × 2 grid of launcher clips. Everything else in this manual describes Produce unless it says Play.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/bitwig/play/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/bitwig/play/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Bitwig</a> · Views</p>
+  <h1><span class="ch-num">10</span> Play, Produce and clip tools</h1>
+  <p class="lead">The pads have two modes. <strong>Produce</strong> is for building a track: select, mute and arm tracks, program steps, edit clips. <strong>Play</strong> is for performing: pad bank B becomes an 8 × 2 grid of launcher clips. Everything else in this manual describes Produce unless it says Play.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.6 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Bitwig Studio</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../setup/">4. Set up Bitwig Studio</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../device/">8. Device view</a></li>
+    <li><a href="../drums/">9. Drum pads, steps and key lanes</a></li>
+    <li><a href="./" aria-current="page">10. Play, Produce and clip tools</a></li>
+    <li><a href="../mixer/">11. Mixer view</a></li>
+    <li><a href="../overview/">12. Overview</a></li>
+    <li><a href="../browser/">13. Browser</a></li>
+    <li><a href="../harmony/">14. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">15. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../workflows/">16. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="../preferences/">17. Script preferences</a></li>
+    <li><a href="../troubleshooting/">18. Troubleshooting</a></li>
+    <li><a href="../quick-reference/">19. Quick-reference card</a></li>
+    <li><a href="../glossary/">20. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="switching-modes">Switching modes</h2>
+<p>Hold <kbd>Oct-</kbd> (or the Shift pad) and tap <strong>pad 5</strong> of pad bank B. The screen says <strong>Play: clip grid</strong> or <strong>Produce</strong>. Bitwig remembers the mode; it is also the script preference <strong>Mode</strong>.</p>
+<h2 id="play-the-clip-grid">Play: the clip grid</h2>
+<p>In the Device and Mixer views the pads are the launcher clips of eight tracks and two scenes: the top row is the first scene of the window, the bottom row the next one.</p>
+<div class="tbl"><table><thead><tr><th>Pad</th><th>Means</th></tr></thead><tbody><tr><td>Lit in the clip's colour, dim</td><td>a stopped clip</td></tr><tr><td>Bright</td><td>playing</td></tr><tr><td>Pulsing</td><td>queued</td></tr><tr><td>Blinking</td><td>recording</td></tr><tr><td>Dim red</td><td>an empty slot on an armed track</td></tr></tbody></table></div>
+<ul><li><strong>Tap</strong> a clip: its track and slot are selected, and it <strong>launches when you let go</strong>.</li><li>Tap an empty slot on an <strong>armed</strong> track to record into it. On an unarmed track nothing launches.</li></ul>
+<div class="tbl"><table><thead><tr><th>Control</th><th>In Play (Device and Mixer views)</th></tr></thead><tbody><tr><td>K1-K8</td><td>Pan of the 8 tracks (in the Device view too)</td></tr><tr><td>K9-K16 (Knob Bank B)</td><td>Send 1 of the 8 tracks</td></tr><tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>Device view: scene window one row up / down. Mixer view: the fader window, as usual</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></td><td>Device view: two rows. Mixer view: eight tracks</td></tr><tr><td>Faders</td><td>As everywhere</td></tr></tbody></table></div>
+<p>The status bar of the Device view reads <strong>Play</strong> and the scenes and tracks in the window ("Scenes 1-2 Tracks 1-8"). The device's remote pages, device switches, drum pads, steps and the Clip page are Produce only. The Overview keeps its transport row, and the Browser works as usual.</p>
+<p><strong>The Clips screen</strong> (firmware 0.90.14 or later): in Play, <kbd>SEQ</kbd> steps <strong>Device → Clips → Mixer → Overview</strong>. Clips shows the same 8 × 2 grid with the clip names; knobs, pads and <kbd>Left</kbd> / <kbd>Right</kbd> work as in the Device view in Play.</p>
+<figure class="screen"><img src="../../img/screen-daw_v1_clips.png" alt="The Clips screen: two scenes of eight tracks."><figcaption>The Clips screen: two scenes of eight tracks.</figcaption></figure>
+<h2 id="play-oct-chords">Play: Oct- chords</h2>
+<p><kbd>Oct-</kbd> (or the Shift pad) + a pad acts on the <strong>selected track</strong> and the project. With Hints on, holding <kbd>Oct-</kbd> names them on the screen.</p>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + pad</th><th>Does</th></tr></thead><tbody><tr><td>9 / 10 / 11</td><td>Mute / solo / arm the selected track</td></tr><tr><td>12</td><td>Stop the selected track</td></tr><tr><td>13</td><td>Launcher overdub on / off</td></tr><tr><td>14</td><td>Launch quantization: the next of None, 8, 4, 2, 1 bars, 1/2, 1/4, 1/8, 1/16</td></tr><tr><td>15</td><td>Stop all (the master track's stop; not verified)</td></tr><tr><td>16</td><td>Return to arrangement</td></tr></tbody></table></div>
+<p>The top row is the same in both modes: 1 / 2 track bank, 3 / 4 scene, 5 Play / Produce, 6 Undo, 7 Redo, 8 launch the scene.</p>
+<h2 id="produce-clip-tools">Produce: clip tools</h2>
+<p>In Produce, <kbd>Oct-</kbd> + a bottom pad works on the <strong>selected track's clip in the first scene of the window</strong> (<kbd>Oct-</kbd> + pads 3 / 4 move the scene). There are two pages.</p>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + pad</th><th>Page 1</th><th>Page 2 (after <em>More tools</em>)</th></tr></thead><tbody><tr><td>9</td><td>Bottom row: Mute</td><td><strong>Delete</strong> the clip (press twice within 3 s)</td></tr><tr><td>10</td><td>Bottom row: Solo</td><td>Double the loop</td></tr><tr><td>11</td><td>Bottom row: Arm</td><td>Halve the loop</td></tr><tr><td>12</td><td>Bottom row: Stop</td><td><strong>Rec 4 bars</strong> into an empty slot</td></tr><tr><td>13</td><td>Bottom row: Launch</td><td>Rec 8 bars into an empty slot</td></tr><tr><td>14</td><td><strong>New clip</strong> in an empty slot (4 bars; preference <em>New clip length</em>)</td><td>Quantize</td></tr><tr><td>15</td><td><strong>Duplicate</strong> the clip</td><td>Return to arrangement</td></tr><tr><td>16</td><td><strong>More tools</strong>: go to page 2</td><td>Back to page 1</td></tr></tbody></table></div>
+<p>Page 2 stays until you press <strong>Back</strong> (or change mode). A message on the screen confirms each tool.</p>
+<h2 id="the-clip-page">The Clip page</h2>
+<p>In the Device view, in Produce, with a clip selected: press <kbd>Right</kbd> past the last remote page. The tab and status bar read <strong>Clip</strong>, and K1-K8 are that clip's settings. <kbd>Left</kbd> goes back to the device.</p>
+<div class="tbl"><table><thead><tr><th>Knob</th><th>Setting</th></tr></thead><tbody><tr><td>K1</td><td>Launch quantization</td></tr><tr><td>K2</td><td>Loop length, a bar a click (a quarter beat with <kbd>Oct-</kbd> or the Shift pad)</td></tr><tr><td>K3</td><td>Transpose, semitones</td></tr><tr><td>K4</td><td>Quantize: turn right to snap the notes</td></tr><tr><td>K5</td><td>Shuffle on / off</td></tr><tr><td>K6</td><td>Accent amount</td></tr><tr><td>K7</td><td>Loop on / off</td></tr><tr><td>K8</td><td>Launch mode</td></tr></tbody></table></div>
+<p>K9-K16 stay the track's remote controls. Play mode, the clip grid, the clip tools and the Clip page are tested on a computer only, not yet in Bitwig with a keyboard.</p>
+    <p class="pager"><a href="../drums/">← Drum pads, steps and key lanes</a><a class="next" href="../mixer/">Mixer view →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

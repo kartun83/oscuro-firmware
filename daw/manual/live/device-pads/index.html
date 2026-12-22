@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Slices, Looper and rack variations · Oscuro DAW manual</title>
-<meta name="description" content="Three Live devices get pad layouts of their own in the Device view. Select the device and pad bank B changes to match it; the screen tells you once which layout is up.">
+<meta name="description" content="Three Live devices get pad layouts of their own in the Device view (Produce mode). Select the device and pad bank B changes to match it; the screen tells you once which layout is up.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#060607">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
 <meta property="og:title" content="Slices, Looper and rack variations · Oscuro DAW manual">
-<meta property="og:description" content="Three Live devices get pad layouts of their own in the Device view. Select the device and pad bank B changes to match it; the screen tells you once which layout is up.">
+<meta property="og:description" content="Three Live devices get pad layouts of their own in the Device view (Produce mode). Select the device and pad bank B changes to match it; the screen tells you once which layout is up.">
 <link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/live/device-pads/">
 <meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/live/device-pads/">
 <meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
@@ -44,7 +44,7 @@
 <header class="page-head"><div class="wrap">
   <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Live</a> · Views</p>
   <h1><span class="ch-num">10</span> Slices, Looper and rack variations</h1>
-  <p class="lead">Three Live devices get pad layouts of their own in the Device view. Select the device and pad bank B changes to match it; the screen tells you once which layout is up.</p>
+  <p class="lead">Three Live devices get pad layouts of their own in the Device view (Produce mode). Select the device and pad bank B changes to match it; the screen tells you once which layout is up.</p>
   <p class="more"><a class="btn ghost" href="../oscuro-live-manual.pdf" download>Download the Live PDF</a> <span class="note">PDF, 0.5 MB</span> </p>
 </div></header>
 <section><div class="wrap guide-grid">
@@ -72,7 +72,7 @@
     <li><a href="../glossary/">21. Glossary</a></li>
   </ul></nav>
   <div class="prose">
-    <p>What the pads become is decided in this order: a Drum Rack, an open key lane, then these three, then device switches, then tracks.</p>
+    <p>What the pads become is decided in this order: the chain pads while open, a selected Drum Rack, an open key lane, then these three, then device switches, then the track's Drum Rack, then tracks.</p>
 <h2 id="simpler-in-slicing-mode">Simpler in Slicing mode</h2>
 <p>The pads become the <strong>slices</strong> of the sample: sixteen at a time, lit in the track's colour, the selected slice bright, dark past the last slice.</p>
 <ul><li><strong>Tap</strong> a pad to select that slice in Live. To hear it, play it on <strong>pad bank A</strong>: slice 1 is note 36 (C1), slice 2 note 37, and so on.</li><li><strong><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></strong> pages by sixteen slices. The status bar shows <em>Slices 1-16/n</em>.</li><li>The screen says <strong>Pads: &lt;device&gt; slices</strong> once.</li></ul>
@@ -84,6 +84,10 @@
 <p>An Instrument or Effect Rack with stored macro variations turns the pads into a variation recall board.</p>
 <ul><li><strong>Top row:</strong> eight variations of a window. Existing ones are dim, the selected one bright. <strong>Tap</strong> to select and recall it.</li><li><strong><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></strong> moves the window by eight.</li><li><strong>Bottom row:</strong> pad 9 <strong>Store</strong> (a new variation from the macros now), pad 10 <strong>Randomize</strong> the macros, pad 16 <strong>Delete</strong> the selected variation (red; <strong>hold half a second</strong>).</li><li>The screen says <strong>Pads: &lt;rack&gt; variations</strong> once.</li></ul>
 <p>A typical use: set the macros, Store; change them, Store again; then recall the variations from the pads while you play.</p>
+<h2 id="chain-pads-the-track-s-devices">Chain pads: the track's devices</h2>
+<p>In the Device view, <strong>Shift pad + <kbd>Left</kbd></strong> puts the selected track's devices on the pads (not from a key lane or a drum steps page). The same gesture closes them, as do another track, another view and Play.</p>
+<ul><li><strong>Top row:</strong> eight devices of a window in the track's colour, the selected one bright. <strong>Tap</strong> selects it in Live.</li><li><strong>Bottom row:</strong> each device's on / off switch, bright when on.</li><li><strong><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></strong> moves the window by eight; <kbd>Left</kbd> / <kbd>Right</kbd> stay the banks.</li></ul>
+<p>Setting <code>chain_pads</code>.</p>
 <h2 id="good-to-know">Good to know</h2>
 <ul><li>Holding the Shift pad still shows the choice of track actions, and the <kbd>Oct-</kbd> / Shift pad chords keep their meaning.</li><li>Plain <kbd>Left</kbd> / <kbd>Right</kbd> stay the device banks.</li><li>These layouts are tested on a computer only, not yet in Live with a keyboard.</li></ul>
     <p class="pager"><a href="../drums/">← Drum pads, steps and key lanes</a><a class="next" href="../mixer/">Mixer view →</a></p>

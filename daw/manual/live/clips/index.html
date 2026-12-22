@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clips on the pads · Oscuro DAW manual</title>
-<meta name="description" content="Launch and record clips from the keyboard. The Clips action turns pad bank B into a small clip launcher: two scenes of eight tracks, with a menu of clip actions on a held pad.">
+<meta name="description" content="Launch, record and edit Session clips from the keyboard. It works through the two pad modes: Play is a clip launcher, Produce has tools for the selected track&#x27;s clip. Oct- (or the Shift pad) + pad 5 of bank B switches; the screen says Play: clip grid or Produce.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#060607">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
 <meta property="og:title" content="Clips on the pads · Oscuro DAW manual">
-<meta property="og:description" content="Launch and record clips from the keyboard. The Clips action turns pad bank B into a small clip launcher: two scenes of eight tracks, with a menu of clip actions on a held pad.">
+<meta property="og:description" content="Launch, record and edit Session clips from the keyboard. It works through the two pad modes: Play is a clip launcher, Produce has tools for the selected track&#x27;s clip. Oct- (or the Shift pad) + pad 5 of bank B switches; the screen says Play: clip grid or Produce.">
 <link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/live/clips/">
 <meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/live/clips/">
 <meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
@@ -44,7 +44,7 @@
 <header class="page-head"><div class="wrap">
   <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Live</a> · Views</p>
   <h1><span class="ch-num">13</span> Clips on the pads</h1>
-  <p class="lead">Launch and record clips from the keyboard. The <strong>Clips</strong> action turns pad bank B into a small clip launcher: two scenes of eight tracks, with a menu of clip actions on a held pad.</p>
+  <p class="lead">Launch, record and edit Session clips from the keyboard. It works through the two pad modes: <strong>Play</strong> is a clip launcher, <strong>Produce</strong> has tools for the selected track's clip. <kbd>Oct-</kbd> (or the Shift pad) + <strong>pad 5</strong> of bank B switches; the screen says <strong>Play: clip grid</strong> or <strong>Produce</strong>.</p>
   <p class="more"><a class="btn ghost" href="../oscuro-live-manual.pdf" download>Download the Live PDF</a> <span class="note">PDF, 0.5 MB</span> </p>
 </div></header>
 <section><div class="wrap guide-grid">
@@ -72,20 +72,25 @@
     <li><a href="../glossary/">21. Glossary</a></li>
   </ul></nav>
   <div class="prose">
-    <h2 id="switching-it-on">Switching it on</h2>
-<p>Hold <kbd>Oct-</kbd> (or the Shift pad) and tap <strong>pad 14</strong> of bank B. Both pad rows now show clips; choose another action (<kbd>Oct-</kbd> + pad 9-13) to go back to the track pads.</p>
-<h2 id="what-the-pads-show">What the pads show</h2>
-<ul><li><strong>Top row:</strong> the clips of the eight tracks in the <strong>selected scene</strong>.</li><li><strong>Bottom row:</strong> the same tracks in the <strong>next scene</strong>.</li><li>Each pad is lit in its clip's colour; empty slots stay dark.</li></ul>
-<h2 id="launching-and-recording">Launching and recording</h2>
-<ul><li><strong>Tap</strong> a pad to launch its clip. The launch happens when you let go, so a hold can open the menu instead.</li><li>Tapping an <strong>empty slot on an armed track</strong> records a new clip there; on an unarmed track the screen says <em>Empty slot (arm the track to record)</em>.</li><li><kbd>Oct-</kbd> + pad 15 stops all clips. <kbd>Oct-</kbd> + pads 3 / 4 move the selected scene, <kbd>Oct-</kbd> + pad 8 launches it.</li></ul>
+    <h2 id="play-the-clip-grid">Play: the clip grid</h2>
+<p>Pad bank B shows the clips of eight tracks in two scenes: the top row is the <strong>selected scene</strong>, the bottom row the <strong>next</strong> one. Each pad has its clip's colour: dim when stopped, bright when playing, pulsing when triggered, blinking while recording. Empty slots are dark, or dim red on an armed track. The Overview keeps its transport row instead.</p>
+<ul><li><strong>Tap</strong> a pad to launch its clip; it launches when you let go.</li><li>Tap an <strong>empty slot on an armed track</strong> to record; on an unarmed track the screen says <em>Empty slot (arm the track to record)</em>.</li></ul>
+<div class="tbl"><table><thead><tr><th>Control</th><th>In Play (Device view)</th></tr></thead><tbody><tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>Move the selected scene; <kbd>Oct-</kbd> held: two scenes</td></tr><tr><td>K1-K8</td><td>Pan of the 8 tracks</td></tr><tr><td>K9-K16</td><td>Send A of the 8 tracks</td></tr></tbody></table></div>
+<p><strong>The Clips screen</strong> (firmware 0.90.14 or later): in Play, <kbd>SEQ</kbd> steps <strong>Device → Clips → Mixer → Overview</strong>; Clips shows the grid with clip names and each playing clip's position.</p>
+<figure class="screen"><img src="../../img/screen-daw_v1_clips.png" alt="The Clips screen: two scenes of eight tracks."><figcaption>The Clips screen: two scenes of eight tracks.</figcaption></figure>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + pad</th><th>In Play, on the selected track</th></tr></thead><tbody><tr><td>9 / 10 / 11</td><td>Mute / solo / arm</td></tr><tr><td>12</td><td>Stop the track's clips</td></tr><tr><td>13</td><td><strong>Capture MIDI</strong></td></tr><tr><td>14</td><td>Launch quantization: the next value</td></tr><tr><td>15</td><td>Stop all clips</td></tr><tr><td>16</td><td>Session / Arrangement view</td></tr></tbody></table></div>
 <h2 id="clip-actions-hold-a-pad">Clip actions: hold a pad</h2>
-<p>Hold a clip pad for half a second. The Browser view opens with a list of actions for that slot:</p>
-<div class="tbl"><table><thead><tr><th>Action</th><th>Does</th></tr></thead><tbody><tr><td>Record 4 bars</td><td>Arms the track if needed and records a 4-bar clip into the empty slot</td></tr><tr><td>Record 8 bars</td><td>The same, 8 bars</td></tr><tr><td>Duplicate</td><td>Duplicates the clip into the slot below</td></tr><tr><td>Quantize</td><td>Quantizes the clip to Live's record quantization (1/16 when that is off)</td></tr><tr><td>Double loop</td><td>Doubles the clip's loop and its notes (MIDI clips only)</td></tr><tr><td>Halve loop</td><td>Halves the clip's loop</td></tr><tr><td>Delete</td><td>Deletes the clip: press <kbd>Right</kbd> twice (the screen asks <em>Delete clip? Right again</em>)</td></tr></tbody></table></div>
-<p>Turn K1 to pick an action, <kbd>Right</kbd> does it, <kbd>Left</kbd> closes the list. The status bar reads <em>Clip</em> and <em>Right: do it  Left: close</em>. Recording into a slot that already has a clip, or on a track that cannot record, gives a short message instead.</p>
-<h2 id="capture-midi">Capture MIDI</h2>
-<p>Played something good without recording? <kbd>Oct-</kbd> + pad 5 of bank B runs Live's <strong>Capture MIDI</strong>. If there is nothing to capture, the screen says so.</p>
+<p>In Play, hold a clip pad for half a second. A list opens for that slot:</p>
+<div class="tbl"><table><thead><tr><th>Action</th><th>Does</th></tr></thead><tbody><tr><td>Record 4 bars</td><td>Arms the track if needed and records a 4-bar clip into the empty slot</td></tr><tr><td>Record 8 bars</td><td>The same, 8 bars</td></tr><tr><td>Duplicate</td><td>Duplicates the clip into the slot below</td></tr><tr><td>Quantize</td><td>Quantizes the clip to Live's record quantization (1/16 when that is off)</td></tr><tr><td>Double loop</td><td>Doubles the clip's loop and its notes (MIDI clips only)</td></tr><tr><td>Halve loop</td><td>Halves the clip's loop</td></tr><tr><td>Delete</td><td>Deletes the clip: press <kbd>Right</kbd> twice</td></tr></tbody></table></div>
+<p>Turn K1 to pick, <kbd>Right</kbd> does it, <kbd>Left</kbd> closes the list.</p>
+<h2 id="produce-clip-tools">Produce: clip tools</h2>
+<p><kbd>Oct-</kbd> + a bottom pad acts on the selected track's clip in the selected scene (<kbd>Oct-</kbd> + pads 3 / 4 move the scene).</p>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + pad</th><th>Page 1</th><th>Page 2 (after <em>More tools</em>)</th></tr></thead><tbody><tr><td>9</td><td>Bottom row: Mute</td><td><strong>Delete</strong> the clip (press twice within 3 s)</td></tr><tr><td>10</td><td>Bottom row: Solo</td><td>Double the loop (MIDI clips)</td></tr><tr><td>11</td><td>Bottom row: Arm</td><td>Halve the loop</td></tr><tr><td>12</td><td>Bottom row: Stop</td><td><strong>Rec 4 bars</strong> into an empty slot</td></tr><tr><td>13</td><td>Bottom row: Launch</td><td>Rec 8 bars</td></tr><tr><td>14</td><td><strong>New clip</strong>, MIDI, 4 bars</td><td>Quantize</td></tr><tr><td>15</td><td><strong>Duplicate</strong></td><td><strong>Capture MIDI</strong></td></tr><tr><td>16</td><td><strong>More tools</strong></td><td>Back to page 1</td></tr></tbody></table></div>
+<p>Page 2 stays until <strong>Back</strong>. The settings of one clip (launch quantization, length, transpose, loop and more) are on the <strong>Clip page</strong> of the Device view (<em>Device view</em>).</p>
+<h2 id="the-older-layout">The older layout</h2>
+<p>With <code>clip_tools = 'list'</code> in <code>user_settings.py</code>, Produce has no clip tools. Instead <kbd>Oct-</kbd> + pad 14 adds <strong>Clips</strong> as a sixth bottom-row action (both rows are the launcher, with the hold list), <kbd>Oct-</kbd> + pad 15 stops all clips and <kbd>Oct-</kbd> + pad 16 switches Session / Arrangement.</p>
 <h2 id="good-to-know">Good to know</h2>
-<ul><li>The clip launcher pads are tested on a computer only, not yet in Live with a keyboard.</li></ul>
+<ul><li>Play, Produce and the clip pads are tested on a computer only, not yet in Live with a keyboard.</li></ul>
     <p class="pager"><a href="../overview/">← Overview</a><a class="next" href="../browser/">Browser →</a></p>
   </div>
 </div></section>

@@ -45,7 +45,7 @@
   <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Bitwig</a> · Views</p>
   <h1><span class="ch-num">8</span> Device view</h1>
   <p class="lead">Play a sound and shape it with the knobs, without looking at the computer. The knobs follow the device you select in Bitwig, page by page, and the screen names every knob and shows its value as Bitwig does.</p>
-  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.5 MB</span> </p>
+  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.6 MB</span> </p>
 </div></header>
 <section><div class="wrap guide-grid">
   <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Bitwig Studio</a></p><ul>
@@ -58,16 +58,17 @@
     <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
     <li><a href="./" aria-current="page">8. Device view</a></li>
     <li><a href="../drums/">9. Drum pads, steps and key lanes</a></li>
-    <li><a href="../mixer/">10. Mixer view</a></li>
-    <li><a href="../overview/">11. Overview</a></li>
-    <li><a href="../browser/">12. Browser</a></li>
-    <li><a href="../harmony/">13. Harmony Helper</a></li>
-    <li><a href="../../keyboard-features/">14. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
-    <li><a href="../workflows/">15. Shape, mix, record, browse, navigate</a></li>
-    <li><a href="../preferences/">16. Script preferences</a></li>
-    <li><a href="../troubleshooting/">17. Troubleshooting</a></li>
-    <li><a href="../quick-reference/">18. Quick-reference card</a></li>
-    <li><a href="../glossary/">19. Glossary</a></li>
+    <li><a href="../play/">10. Play, Produce and clip tools</a></li>
+    <li><a href="../mixer/">11. Mixer view</a></li>
+    <li><a href="../overview/">12. Overview</a></li>
+    <li><a href="../browser/">13. Browser</a></li>
+    <li><a href="../harmony/">14. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">15. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../workflows/">16. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="../preferences/">17. Script preferences</a></li>
+    <li><a href="../troubleshooting/">18. Troubleshooting</a></li>
+    <li><a href="../quick-reference/">19. Quick-reference card</a></li>
+    <li><a href="../glossary/">20. Glossary</a></li>
   </ul></nav>
   <div class="prose">
     <h2 id="getting-there">Getting there</h2>
@@ -76,7 +77,8 @@
 <figure class="screen"><img src="../../img/screen-daw_v1_device.png" alt="The Device view: Polymer, remote page 2 of 5 (Filter). Cutoff and Drive show a modulation tick; K6-K8 have nothing on this page. The selected track, Lead Synth, is at the bottom."><figcaption>The Device view: Polymer, remote page 2 of 5 (Filter). Cutoff and Drive show a modulation tick; K6-K8 have nothing on this page. The selected track, Lead Synth, is at the bottom.</figcaption></figure>
 <ul><li><strong>Status bar:</strong> the device's name on the left; the remote page's position and name in the middle ("2/5 Filter").</li><li><strong>Eight knob cells</strong> for K1-K8: name, value, arc. A tick on the arc shows where modulation has the parameter right now. A dim, empty cell has no parameter on this page; its knob does nothing.</li><li><strong>The selected track</strong> along the bottom: its colour bar, its name, and its <strong>M</strong>, <strong>S</strong>, <strong>R</strong> (mute, solo, arm) lit when on.</li></ul>
 <h2 id="the-controls">The controls</h2>
-<div class="tbl"><table><thead><tr><th>Control</th><th>In the Device view</th></tr></thead><tbody><tr><td>K1-K8</td><td>The selected device's <strong>remote controls</strong>, the current page</td></tr><tr><td>K9-K16 (Knob Bank B)</td><td>The selected <strong>track's</strong> remote controls</td></tr><tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>Previous / next remote page</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></td><td>Previous / next device in the track's chain</td></tr><tr><td><kbd>Oct-</kbd> or Shift pad held while turning</td><td>Fine steps</td></tr><tr><td>Pad bank B</td><td>The device's on/off switches, when it has any (below); on a drum track the drum pads (see <em>Drum pads and steps</em>); otherwise tracks</td></tr><tr><td>hold <kbd>SEQ</kbd></td><td>Browser: replace this device</td></tr><tr><td><kbd>Oct-</kbd> + hold <kbd>SEQ</kbd></td><td>Browser: insert a device after this one</td></tr><tr><td>Shift pad + <kbd>Right</kbd></td><td>Steps for one key of the track (see <em>Drum pads, steps and key lanes</em>)</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Control</th><th>In the Device view</th></tr></thead><tbody><tr><td>K1-K8</td><td>The selected device's <strong>remote controls</strong>, the current page</td></tr><tr><td>K9-K16 (Knob Bank B)</td><td>The selected <strong>track's</strong> remote controls</td></tr><tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>Previous / next remote page. Past the last page: the <strong>Clip</strong> page, when a clip is selected</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></td><td>Previous / next device in the track's chain</td></tr><tr><td><kbd>Oct-</kbd> or Shift pad held while turning</td><td>Fine steps</td></tr><tr><td>Pad bank B</td><td>The device's on/off switches, when it has any (below); on a drum track the drum pads (see <em>Drum pads and steps</em>); otherwise tracks</td></tr><tr><td>hold <kbd>SEQ</kbd></td><td>Browser: replace this device</td></tr><tr><td><kbd>Oct-</kbd> + hold <kbd>SEQ</kbd></td><td>Browser: insert a device after this one</td></tr><tr><td>Shift pad + <kbd>Right</kbd></td><td>Steps for one key of the track (see <em>Drum pads, steps and key lanes</em>)</td></tr></tbody></table></div>
+<p>This is the Device view in <strong>Produce</strong>. In <strong>Play</strong> its knobs and pads are the clip grid's (see <em>Play, Produce and clip tools</em>).</p>
 <p>Pads, faders and transport work as everywhere (see <em>Controls that work in every view</em>).</p>
 <h2 id="remote-controls-what-the-knobs-reach">Remote controls: what the knobs reach</h2>
 <p>Bitwig gives every device <strong>remote control pages</strong>: sets of eight parameters chosen to be useful together (for Polymer: <em>Oscillator</em>, <em>Filter</em>, <em>Envelope</em>…). Bitwig's own devices come with pages; for plug-ins and your own devices you can make pages in the device's remote-controls panel in Bitwig. The knobs always show the page the screen names.</p>
@@ -87,6 +89,8 @@
 <ul><li><strong>Top row (pads 1-8):</strong> the switches of the current page, under the knob with the same number.</li><li><strong>Bottom row (pads 9-16):</strong> the switches of the next page.</li><li>A switch's pad is lit in Bitwig orange: <strong>bright = on</strong>, dim = off. Pads without a switch stay dark and do nothing.</li><li>Tap a pad to flip the switch. Like a knob, it touches the parameter, so Bitwig can record the flip as automation.</li></ul>
 <p>You can tell the pads changed meaning three ways: the message <strong>Pads: Polymer switches</strong> appears once, the status bar adds <strong>| pads</strong> after the page name ("2/5 Filter | pads"), and the pads turn orange.</p>
 <p>The <kbd>Oct-</kbd> and Shift pad chords on the pads still do what they do everywhere (track bank, scenes, choosing the bottom-row action). To mute or select tracks with the pads, tap <kbd>SEQ</kbd> to the <strong>Mixer</strong>, or pick a device without switches.</p>
+<h2 id="device-tools-on-the-pads-opt-in">Device tools on the pads (opt-in)</h2>
+<p>Set the script preference <strong>Device view bottom row</strong> to <em>Device tools</em>. While the pads are track pads, the Device view's bottom row then becomes: <strong>Preset &lt;</strong>, <strong>Preset &gt;</strong> (step the device's presets), <strong>Bypass</strong> (lit = on), <strong>Reset</strong> (the parameter you turned in the last 30 seconds goes back to its default), <strong>Clear arm</strong>, <strong>Clear solo</strong>, <strong>Clear mute</strong> (every track; lit while any has it) and <strong>Undo</strong>. It replaces mute / solo / arm in this view only; the Mixer keeps them. Each pad is a preference (<em>Device row pad 1-8</em>). Preset stepping uses calls Bitwig has deprecated; they still work in 6.2.</p>
 <h2 id="how-fine-is-a-knob">How fine is a knob?</h2>
 <p>A knob click moves a parameter by 1/128 of its range. Holding <kbd>Oct-</kbd> or the Shift pad makes it 1/1024 for exact settings. The script preference <em>Knob steps → Fine (256)</em> halves the normal step. Turning fast makes bigger jumps if <strong>Globe → Physical Controls → Knob Curve</strong> is set to the exponential curve.</p>
 <h2 id="when-there-is-no-device">When there is no device</h2>

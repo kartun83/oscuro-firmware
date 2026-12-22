@@ -45,7 +45,7 @@
   <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Bitwig</a> · The surface</p>
   <h1><span class="ch-num">6</span> Controls that work in every view</h1>
   <p class="lead">Some controls do the same thing whatever the screen shows: the transport, the view button, the tracks on pad bank B and the second fader bank. Learn these once and they work everywhere.</p>
-  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.5 MB</span> </p>
+  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.6 MB</span> </p>
 </div></header>
 <section><div class="wrap guide-grid">
   <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Bitwig Studio</a></p><ul>
@@ -58,22 +58,23 @@
     <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
     <li><a href="../device/">8. Device view</a></li>
     <li><a href="../drums/">9. Drum pads, steps and key lanes</a></li>
-    <li><a href="../mixer/">10. Mixer view</a></li>
-    <li><a href="../overview/">11. Overview</a></li>
-    <li><a href="../browser/">12. Browser</a></li>
-    <li><a href="../harmony/">13. Harmony Helper</a></li>
-    <li><a href="../../keyboard-features/">14. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
-    <li><a href="../workflows/">15. Shape, mix, record, browse, navigate</a></li>
-    <li><a href="../preferences/">16. Script preferences</a></li>
-    <li><a href="../troubleshooting/">17. Troubleshooting</a></li>
-    <li><a href="../quick-reference/">18. Quick-reference card</a></li>
-    <li><a href="../glossary/">19. Glossary</a></li>
+    <li><a href="../play/">10. Play, Produce and clip tools</a></li>
+    <li><a href="../mixer/">11. Mixer view</a></li>
+    <li><a href="../overview/">12. Overview</a></li>
+    <li><a href="../browser/">13. Browser</a></li>
+    <li><a href="../harmony/">14. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">15. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../workflows/">16. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="../preferences/">17. Script preferences</a></li>
+    <li><a href="../troubleshooting/">18. Troubleshooting</a></li>
+    <li><a href="../quick-reference/">19. Quick-reference card</a></li>
+    <li><a href="../glossary/">20. Glossary</a></li>
   </ul></nav>
   <div class="prose">
     <h2 id="transport">Transport</h2>
 <div class="tbl"><table><thead><tr><th>Control</th><th>Does</th></tr></thead><tbody><tr><td><kbd>SEQ PLAY</kbd></td><td>Play / stop. Lit while Bitwig plays</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>SEQ PLAY</kbd></td><td>Stop and return to the start</td></tr><tr><td><kbd>SEQ REC</kbd></td><td>Arranger record. Lit while recording; blinks slowly while launcher overdub is on</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>SEQ REC</kbd></td><td>Launcher overdub on / off</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>SEQ</kbd> (tap)</td><td>Metronome on / off</td></tr><tr><td><kbd>Oct-</kbd> + K8</td><td>Tempo: one BPM per click; hold the Shift pad as well for 0.1 BPM. The new tempo shows as a message</td></tr></tbody></table></div>
 <h2 id="views">Views</h2>
-<div class="tbl"><table><thead><tr><th>Control</th><th>Does</th></tr></thead><tbody><tr><td><kbd>SEQ</kbd> (tap)</td><td>Next view: <strong>Device → Mixer → Overview → Device</strong>. <kbd>SEQ</kbd> is lit in every view except Device</td></tr><tr><td><kbd>SEQ</kbd> (hold half a second)</td><td><strong>Browser</strong>: replace the selected device, or add one to a track that has none</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>SEQ</kbd> (hold)</td><td><strong>Browser</strong>: insert a new device after the selected one</td></tr><tr><td><kbd>SEQ</kbd> in the Browser</td><td>Close it without loading and go back to the view you came from</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Control</th><th>Does</th></tr></thead><tbody><tr><td><kbd>SEQ</kbd> (tap)</td><td>Next view: <strong>Device → Mixer → Overview → Device</strong>; in Play with firmware 0.90.14 or later <strong>Device → Clips → Mixer → Overview</strong>. <kbd>SEQ</kbd> is lit in every view except Device</td></tr><tr><td><kbd>SEQ</kbd> (hold half a second)</td><td><strong>Browser</strong>: replace the selected device, or add one to a track that has none</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>SEQ</kbd> (hold)</td><td><strong>Browser</strong>: insert a new device after the selected one</td></tr><tr><td><kbd>SEQ</kbd> in the Browser</td><td>Close it without loading and go back to the view you came from</td></tr></tbody></table></div>
 <h2 id="oct-is-the-modifier">Oct- is the modifier</h2>
 <p>The SMK-37 has no Shift button, so <strong><kbd>Oct-</kbd> held</strong> is the modifier for everything the script does. A chord with <kbd>Oct-</kbd> never shifts the octave: a lone tap of <kbd>Oct-</kbd> still steps the octave down when you let go, but once you used <kbd>Oct-</kbd> together with another control, its release does nothing.</p>
 <p>The <strong>Shift pad</strong> works the same way for the script. Make one pad a Shift key in <strong>Globe → Physical Controls → Pads → Shift Pad</strong>. It is optional; everything has an <kbd>Oct-</kbd> chord too. Two things only the Shift pad does:</p>
@@ -81,15 +82,17 @@
 <p>Held while turning a knob, either one gives <strong>fine steps</strong> (eight times finer than normal).</p>
 <h2 id="tracks-on-pad-bank-b">Tracks on pad bank B</h2>
 <p>Press <kbd>Knob Bank</kbd> and <kbd>Fader Bank</kbd> together to switch the pads between bank A and bank B. <strong>Bank A plays notes</strong> (and the Harmony Helper when it is on); <strong>bank B controls tracks</strong>, so you can switch back and forth without losing either.</p>
-<blockquote><p><strong>Exceptions in the Device view.</strong> When the selected device has on/off switches, pad bank B toggles those instead of the tracks (see <em>Device view</em>). On a drum track it becomes the drum pads and the step sequencer (see <em>Drum pads and steps</em>). The Mixer and Overview always keep the track pads.</p></blockquote>
-<ul><li><strong>Top row, pads 1-8: select a track.</strong> Each pad is lit in its track's colour; the selected track is brightest. Unlit pads have no track.</li><li><strong>Bottom row, pads 9-16: one action on the same eight tracks.</strong> Which action is up to you:</li></ul>
+<blockquote><p><strong>What can take over pad bank B.</strong> In <strong>Play</strong> mode the pads are a clip grid in the Device and Mixer views (see <em>Play, Produce and clip tools</em>). In Produce, in the Device view, a device with on/off switches takes the pads (see <em>Device view</em>), and a drum track turns them into drum pads and steps (see <em>Drum pads and steps</em>). In the Overview the <strong>bottom row is the transport</strong> (see <em>Overview</em>).</p></blockquote>
+<ul><li><strong>Top row, pads 1-8: select a track.</strong> Each pad is lit in its track's colour; the selected track is brightest. Unlit pads have no track.</li><li><strong>Bottom row, pads 9-16: one action on the same eight tracks</strong> (Produce). Which action is up to you:</li></ul>
 <div class="tbl"><table><thead><tr><th>Pad to choose it</th><th>Action</th><th>Lit</th></tr></thead><tbody><tr><td>9</td><td><strong>Mute</strong></td><td>yellow, bright when muted</td></tr><tr><td>10</td><td><strong>Solo</strong></td><td>blue, bright when soloed</td></tr><tr><td>11</td><td><strong>Arm</strong></td><td>red, bright when armed</td></tr><tr><td>12</td><td><strong>Stop</strong> the track's clip</td><td>grey, pulses while a clip plays, blinks when a stop is queued</td></tr><tr><td>13</td><td><strong>Launch</strong> the clip in the selected scene</td><td>the clip's colour; dim = stopped, pulse = queued, blink = recording</td></tr></tbody></table></div>
 <p>To choose, hold <kbd>Oct-</kbd> (or the Shift pad) and tap pad 9-13. The choice stays until you change it. Only while you hold the <strong>Shift pad</strong> do pads 9-13 light up as the menu, with the current action brightest.</p>
 <p><strong>Moving around with the top row</strong> (hold <kbd>Oct-</kbd> or the Shift pad):</p>
-<div class="tbl"><table><thead><tr><th>Pad</th><th>Does</th></tr></thead><tbody><tr><td>1 / 2</td><td>Previous / next eight tracks</td></tr><tr><td>3 / 4</td><td>Scene up / down (which scene <em>Launch</em> uses)</td></tr><tr><td>8</td><td>Launch the whole selected scene</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Pad</th><th>Does</th></tr></thead><tbody><tr><td>1 / 2</td><td>Previous / next eight tracks</td></tr><tr><td>3 / 4</td><td>Scene up / down (which scene <em>Launch</em> uses)</td></tr><tr><td>5</td><td>Toggle <strong>Play / Produce</strong></td></tr><tr><td>6 / 7</td><td>Undo / Redo</td></tr><tr><td>8</td><td>Launch the whole selected scene</td></tr></tbody></table></div>
+<p>In Produce, <kbd>Oct-</kbd> + pads 14, 15 and 16 are <strong>New clip</strong>, <strong>Duplicate</strong> and <strong>More tools</strong> (see <em>Play, Produce and clip tools</em>). In Play the whole bottom row is different chords.</p>
+<p><strong>Pad names.</strong> With <em>Settings → Display → Hints</em> on, holding <kbd>Oct-</kbd> names the 16 pads of bank B: the tracks and their action, or, in Play and on the second clip tools page, the <kbd>Oct-</kbd> chords.</p>
 <h2 id="faders">Faders</h2>
 <ul><li><strong>Fader Bank A (normal):</strong> faders 1-4 are the volumes of four tracks, the <em>fader window</em>. In the Mixer view the window is marked F1-F4; <kbd>Left</kbd> / <kbd>Right</kbd> move it there.</li><li><strong>Fader Bank B:</strong> faders 1-4 are the <strong>selected track's</strong> Volume, Pan, Send 1 and Send 2.</li></ul>
-<p>Faders use <strong>soft takeover</strong>: a fader that does not sit where the value is waits until you move it across the value, then takes over. A message tells you which way to move it. <em>Fader pick-up → Jump</em> in the script preferences switches this off. Details in <em>Mixer view</em>.</p>
+<p>Faders use <strong>soft takeover</strong>: a fader that does not sit where the value is waits until you move it across the value, then takes over. With firmware 0.91.26 or later the keyboard does this itself for faders 1-4 (a waiting strip's volume bar is dimmed in the Mixer view); Fader Bank B, and older firmware, show which way to move the fader. <em>Fader pick-up → Jump</em> in the script preferences switches this off. Details in <em>Mixer view</em>.</p>
 <h2 id="knob-bank-b">Knob Bank B</h2>
 <p><kbd>Knob Bank</kbd> switches the knobs between bank A (K1-K8) and bank B (K9-K16). What K9-K16 do depends on the view. The screen shows the bank you are on.</p>
 <h2 id="recording-automation-by-touch">Recording automation by touch</h2>

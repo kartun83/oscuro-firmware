@@ -45,7 +45,7 @@
   <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Bitwig</a> · Getting started</p>
   <h1><span class="ch-num">1</span> What the DAW builds do</h1>
   <p class="lead">The DAW builds turn the SMK-37 into a controller that knows your DAW. With the Oscuro script in Bitwig Studio, Ableton Live, FL Studio, Logic Pro or REAPER, the knobs follow the device you are working on, the faders mix, the pads select and mute tracks, and the screen shows names, values, levels and the browser (in Logic Pro: the clip grid).</p>
-  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.5 MB</span> </p>
+  <p class="more"><a class="btn ghost" href="../oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.6 MB</span> </p>
 </div></header>
 <section><div class="wrap guide-grid">
   <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Bitwig Studio</a></p><ul>
@@ -58,16 +58,17 @@
     <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
     <li><a href="../device/">8. Device view</a></li>
     <li><a href="../drums/">9. Drum pads, steps and key lanes</a></li>
-    <li><a href="../mixer/">10. Mixer view</a></li>
-    <li><a href="../overview/">11. Overview</a></li>
-    <li><a href="../browser/">12. Browser</a></li>
-    <li><a href="../harmony/">13. Harmony Helper</a></li>
-    <li><a href="../../keyboard-features/">14. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
-    <li><a href="../workflows/">15. Shape, mix, record, browse, navigate</a></li>
-    <li><a href="../preferences/">16. Script preferences</a></li>
-    <li><a href="../troubleshooting/">17. Troubleshooting</a></li>
-    <li><a href="../quick-reference/">18. Quick-reference card</a></li>
-    <li><a href="../glossary/">19. Glossary</a></li>
+    <li><a href="../play/">10. Play, Produce and clip tools</a></li>
+    <li><a href="../mixer/">11. Mixer view</a></li>
+    <li><a href="../overview/">12. Overview</a></li>
+    <li><a href="../browser/">13. Browser</a></li>
+    <li><a href="../harmony/">14. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">15. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../workflows/">16. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="../preferences/">17. Script preferences</a></li>
+    <li><a href="../troubleshooting/">18. Troubleshooting</a></li>
+    <li><a href="../quick-reference/">19. Quick-reference card</a></li>
+    <li><a href="../glossary/">20. Glossary</a></li>
   </ul></nav>
   <div class="prose">
     <h2 id="one-build-daw-bt">One build: DAW BT</h2>
@@ -75,7 +76,7 @@
 <p>Earlier versions also came as a USB-only <strong>DAW</strong> build with the same features. It is no longer published: DAW BT does everything it did over USB, and Bluetooth stays off until you tap <kbd>BT</kbd>. Everything in this manual works in DAW BT, except where a page says it needs Bluetooth.</p>
 <p>The DAW builds run on the M-Vave <strong>SMK-37 Elite</strong> and its twins: the SMK-37 Pro, the MKE-P37 and the Starrykey 37 Play. Only the Elite and the Pro have been tried on a unit.</p>
 <h2 id="what-the-keyboard-does-in-a-daw-build">What the keyboard does in a DAW build</h2>
-<ul><li><strong>Keys, pads, wheels and pedal play MIDI</strong> into your DAW, as on any controller. The sound comes from the DAW. The build has no synth patches; a small built-in test voice plays from the keys and pads on the keyboard itself and cannot be switched off.</li><li><strong>With the Oscuro script</strong>, the knobs, faders, pad bank B, <kbd>Left</kbd> / <kbd>Right</kbd>, <kbd>SEQ</kbd>, <kbd>SEQ PLAY</kbd> and <kbd>SEQ REC</kbd> belong to the DAW. The screen draws four views of your project: <strong>Device</strong>, <strong>Mixer</strong>, <strong>Overview</strong> and <strong>Browser</strong> (Logic Pro: <strong>Clips</strong> in place of the Browser).</li><li><strong>The keyboard's own musical features stay</strong>: the Harmony Helper (a chord partner on the pads), Scale and Chord modes, the arpeggiator, Note Repeat and the step sequencer. Pad bank A stays notes, so you can play drums or chords while bank B controls tracks.</li><li><strong>Without a script</strong>, or with M-Vave's stock script, the keyboard is a plain MIDI controller with editable presets.</li></ul>
+<ul><li><strong>Keys, pads, wheels and pedal play MIDI</strong> into your DAW, as on any controller. The sound comes from the DAW. The build has no synth patches; a small built-in test voice plays from the keys and pads on the keyboard itself and cannot be switched off.</li><li><strong>With the Oscuro script</strong>, the knobs, faders, pad bank B, <kbd>Left</kbd> / <kbd>Right</kbd>, <kbd>SEQ</kbd>, <kbd>SEQ PLAY</kbd> and <kbd>SEQ REC</kbd> belong to the DAW. The screen draws four views of your project: <strong>Device</strong>, <strong>Mixer</strong>, <strong>Overview</strong> and <strong>Browser</strong> (plus a <strong>Clips</strong> screen in Play mode; in Logic Pro, <strong>Clips</strong> takes the place of the Browser).</li><li><strong>The keyboard's own musical features stay</strong>: the Harmony Helper (a chord partner on the pads), Scale and Chord modes, the arpeggiator, Note Repeat and the step sequencer. Pad bank A stays notes, so you can play drums or chords while bank B controls tracks.</li><li><strong>Without a script</strong>, or with M-Vave's stock script, the keyboard is a plain MIDI controller with editable presets.</li></ul>
 <h2 id="how-the-pieces-fit">How the pieces fit</h2>
 <p>Your computer runs the DAW and the Oscuro script for it. The script and the keyboard talk over the <strong>Oscuro DAW protocol</strong>: the keyboard reports what you touch ("K3 turned two steps"), the script decides what that does in the DAW and sends back what the screen and lights should show. Notes travel as ordinary MIDI beside it.</p>
 <p>There are five scripts (REAPER's is an extension), one per DAW, and this manual comes in five books, one for each. Each book also has a one-page cheat sheet, the quick-reference card on its own, to print:</p>
