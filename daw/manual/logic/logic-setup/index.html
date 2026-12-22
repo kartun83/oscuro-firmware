@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up Logic Pro · Oscuro DAW manual</title>
+<meta name="description" content="The SMK-37 Oscuro script is a Logic Pro control-surface script in the folder logic/Kartun/SMK-37 Oscuro USB.device of the DAW package (the Logic script zip holds the same Kartun folder). Logic loads scripts from /Library/Audio/MIDI Device Scripts/ and matches this one to the keyboard by its CoreMIDI identity: manufacturer Kartun, model SMK-37 Oscuro USB. Copy it once (it needs an administrator), connect the keyboard, and Logic adds the surface.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Set up Logic Pro · Oscuro DAW manual">
+<meta property="og:description" content="The SMK-37 Oscuro script is a Logic Pro control-surface script in the folder logic/Kartun/SMK-37 Oscuro USB.device of the DAW package (the Logic script zip holds the same Kartun folder). Logic loads scripts from /Library/Audio/MIDI Device Scripts/ and matches this one to the keyboard by its CoreMIDI identity: manufacturer Kartun, model SMK-37 Oscuro USB. Copy it once (it needs an administrator), connect the keyboard, and Logic adds the surface.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-setup/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-setup/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Getting started</p>
+  <h1><span class="ch-num">4</span> Set up Logic Pro</h1>
+  <p class="lead">The SMK-37 Oscuro script is a Logic Pro control-surface script in the folder <code>logic/Kartun/SMK-37 Oscuro USB.device</code> of the DAW package (the Logic script zip holds the same <code>Kartun</code> folder). Logic loads scripts from <code>/Library/Audio/MIDI Device Scripts/</code> and matches this one to the keyboard by its CoreMIDI identity: manufacturer <strong>Kartun</strong>, model <strong>SMK-37 Oscuro USB</strong>. Copy it once (it needs an administrator), connect the keyboard, and Logic adds the surface.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="./" aria-current="page">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../logic-device/">8. Device view</a></li>
+    <li><a href="../logic-clips/">9. Play, Produce and the clip grid</a></li>
+    <li><a href="../logic-mixer/">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="../logic-limits/">15. What Logic does not offer</a></li>
+    <li><a href="../logic-settings/">16. Script settings</a></li>
+    <li><a href="../logic-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <blockquote><p><strong>Written for Logic Pro 13 on macOS.</strong> Tested with Logic Pro 13 and an SMK-37 Oscuro running Oscuro firmware 0.91.35. Other Logic versions have not been tried.</p></blockquote>
+<h2 id="install-the-script">Install the script</h2>
+<ol><li>Quit Logic.</li><li>Stop any other Oscuro host and disable any Mackie Control surface that uses the keyboard's port: only one host may talk to the keyboard's DAW port.</li><li>Copy the <code>Kartun</code> folder (it holds <code>SMK-37 Oscuro USB.device/config.lua</code> and <code>icon.png</code>) into <code>/Library/Audio/MIDI Device Scripts/</code>. Finder asks for an administrator password; in Terminal, from the package folder:</li></ol>
+<p>``<code>sh sudo mkdir -p "/Library/Audio/MIDI Device Scripts/Kartun" sudo cp -R "Kartun/SMK-37 Oscuro USB.device" "/Library/Audio/MIDI Device Scripts/Kartun/" </code>``</p>
+<p>The folder name must stay <code>Kartun/SMK-37 Oscuro USB.device</code>: Logic matches the script by the keyboard's CoreMIDI manufacturer and model. An older <code>Oscuro.device</code> folder or an <code>Oscuro</code> folder is not matched to the keyboard; remove it and its <code>Oscuro</code> surface:</p>
+<p>``<code>sh sudo rm -rf "/Library/Audio/MIDI Device Scripts/Oscuro" </code>``</p>
+<ol start="4"><li>When you update Oscuro, replace the <code>SMK-37 Oscuro USB.device</code> folder with the one from the new package.</li></ol>
+<h2 id="add-the-surface">Add the surface</h2>
+<ol><li>Connect the SMK-37 Oscuro by USB, running the DAW or DAW BT build.</li><li>Start Logic. Logic scans scripts at launch and when a MIDI device appears; it should add the surface <strong>SMK-37 Oscuro USB</strong> by itself.</li><li>Open <em>Logic Pro → Control Surfaces → Setup…</em> and check: - the surface <strong>SMK-37 Oscuro USB</strong> is listed; - its <strong>Input</strong> and <strong>Output</strong> are the keyboard's single port, <strong>SMK-37 Oscuro USB</strong>; - remove old surfaces named <em>Oscuro</em>, <em>Oscuro Keyboard Spike</em>, <em>Oscuro Role Spike</em> or a Mackie Control on the same port.</li></ol>
+<p>If Logic did not add it, click <strong>+</strong> in the Setup window, choose <strong>SMK-37 Oscuro USB</strong>, and set both ports.</p>
+<ol start="4"><li>The keyboard's screen turns to the <strong>Device</strong> view once the script reaches it. Setup's <em>Version</em> column shows the script's version, <strong>1.0.0</strong>; the keyboard's firmware version is under <kbd>Globe</kbd> → About.</li></ol>
+<p>The script talks to the port named <code>SMK-37 Oscuro USB</code>. On the 0.91.x keyboard tested with Logic it is the only port, also with <em>USB Ports: Split</em>. If your keyboard enumerates a different endpoint name, change <code>PORT</code> at the top of <code>config.lua</code> and restart Logic (see <em>Script settings</em>).</p>
+<h2 id="keep-other-hosts-and-scripts-off">Keep other hosts and scripts off</h2>
+<p>Only one Oscuro host may own the keyboard's DAW port. Stop the MCU/Logic bridge before using this script, and set any Mackie Control surface on the keyboard to <em>None</em> in Setup. M-Vave's stock script or control surface for its own firmware speaks a different language; keep only <strong>SMK-37 Oscuro USB</strong> active on the keyboard's port.</p>
+<h2 id="the-manual-next-to-the-script">The manual next to the script</h2>
+<p>Logic has no script help page. The DAW package puts this manual, <code>oscuro-logic-manual.pdf</code>, next to the <code>Kartun</code> folder in <code>logic/</code> (and in <code>guides/</code>); its last page is the quick-reference card. Keep it beside the script, or anywhere you can find it.</p>
+<h2 id="settings">Settings</h2>
+<p>Logic has no preference panel for Lua control-surface scripts, and the script has no settings file. Its choices are fixed (see <em>Script settings</em>): <kbd>SEQ</kbd> always changes the views, faders always use soft takeover, the accent is orange, and there are no modulation ticks. Advanced changes are constants at the top of <code>config.lua</code>; they need an administrator and a Logic restart.</p>
+    <p class="pager"><a href="../connect/">← Connect: USB and Bluetooth</a><a class="next" href="../screen/">Reading the screen →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

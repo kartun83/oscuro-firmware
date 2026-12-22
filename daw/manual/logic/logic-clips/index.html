@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play, Produce and the clip grid · Oscuro DAW manual</title>
+<meta name="description" content="Logic&#x27;s Live Loops cells can be launched from pad bank B. The pads have two modes: Produce for the track pads and the clip tools, and Play for the clip grid. Oct- + top pad 5 (or the Shift pad + top pad 5) toggles them; the screen says Play: clip grid or Produce. The script starts in Produce, and the mode is not remembered across restarts.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Play, Produce and the clip grid · Oscuro DAW manual">
+<meta property="og:description" content="Logic&#x27;s Live Loops cells can be launched from pad bank B. The pads have two modes: Produce for the track pads and the clip tools, and Play for the clip grid. Oct- + top pad 5 (or the Shift pad + top pad 5) toggles them; the screen says Play: clip grid or Produce. The script starts in Produce, and the mode is not remembered across restarts.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-clips/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-clips/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Views</p>
+  <h1><span class="ch-num">9</span> Play, Produce and the clip grid</h1>
+  <p class="lead">Logic's Live Loops cells can be launched from pad bank B. The pads have two modes: <strong>Produce</strong> for the track pads and the clip tools, and <strong>Play</strong> for the clip grid. <kbd>Oct-</kbd> + top pad 5 (or the Shift pad + top pad 5) toggles them; the screen says <em>Play: clip grid</em> or <em>Produce</em>. The script starts in Produce, and the mode is not remembered across restarts.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../logic-setup/">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../logic-device/">8. Device view</a></li>
+    <li><a href="./" aria-current="page">9. Play, Produce and the clip grid</a></li>
+    <li><a href="../logic-mixer/">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="../logic-limits/">15. What Logic does not offer</a></li>
+    <li><a href="../logic-settings/">16. Script settings</a></li>
+    <li><a href="../logic-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="play-mode">Play mode</h2>
+<p>In Play, pad bank B becomes an <strong>8 × 2 clip grid</strong> in the Device, Mixer and Clips views (in the Overview it stays the track pads):</p>
+<ul><li><strong>Columns are the eight tracks of the current bank</strong> (top-row pad 1 is the first track, and so on), in the tracks' colours.</li><li><strong>Top row (pads 1-8):</strong> the first Live Loops row of each track; <strong>bottom row (pads 9-16):</strong> the second row.</li><li>Each pad is lit in its clip's colour: bright playing, dim stopped, pulsing queued, blinking recording; an empty slot of an armed track is dark red.</li><li><strong>Tap a pad:</strong> the press selects that track and the release launches its cell in that row (Logic's Live Loops row 1 or row 2). Releasing after a hold launches it too; there is no hold menu on a clip.</li></ul>
+<p><strong>Play chords</strong> (hold <kbd>Oct-</kbd> or the Shift pad and tap a bottom-row pad):</p>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + pad</th><th>Does</th></tr></thead><tbody><tr><td>9 / 10 / 11</td><td>Mute / Solo / Arm the selected track</td></tr><tr><td>12</td><td>Stop all clips (Logic's Stop All Clips key command)</td></tr><tr><td>13</td><td>Overdub</td></tr><tr><td>14</td><td>Shows <em>Launch Q: Logic setting</em>: launch quantization is a Logic setting, not a script value</td></tr><tr><td>15</td><td>Stop all clips again</td></tr><tr><td>16</td><td>Back to Arrangement (the script's <em>To Arranger</em> key command)</td></tr></tbody></table></div>
+<p>The top-row chords stay as everywhere: <kbd>Oct-</kbd> + pads 1 / 2 track bank, 3 / 4 scene, 5 back to Produce, 6 / 7 Undo / Redo, 8 launch scene.</p>
+<p>In Play the Device view's knobs act as the Mixer's (K1-K8 pan, K9-K16 send 1 of the eight tracks); the Mixer view's knobs and faders stay as they are. The Overview keeps its own knobs and track pads.</p>
+<h2 id="produce-mode-and-the-clip-tools">Produce mode and the clip tools</h2>
+<p>Produce is the normal track-pad mode: the top row selects tracks; the bottom row does the chosen action (<em>Mute</em>, <em>Solo</em>, <em>Arm</em>, <em>Stop</em>, <em>Launch</em>). Hold <kbd>Oct-</kbd> or the Shift pad and tap bottom pads 9-13 to choose the action; the screen confirms with <em>Pads: Mute</em> (and so on).</p>
+<p>While producing, hold <kbd>Oct-</kbd> or the Shift pad and use the bottom row for the clip tools:</p>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + bottom pad</th><th>Does</th></tr></thead><tbody><tr><td>9-13</td><td>Choose the bottom-row action: Mute, Solo, Arm, Stop, Launch</td></tr><tr><td>14</td><td>Create Clip (Logic's Create Clip key command)</td></tr><tr><td>15</td><td>Shows <em>Duplicate: Logic Edit menu</em>: use Logic's Edit menu</td></tr><tr><td>16</td><td>Opens the <strong>Clip tools</strong> page (stays latched; tap again, or use Back, to close)</td></tr></tbody></table></div>
+<p>On the <strong>Clip tools</strong> page (the bottom-row pad names show it), hold <kbd>Oct-</kbd> or the Shift pad and tap:</p>
+<div class="tbl"><table><thead><tr><th><kbd>Oct-</kbd> + bottom pad</th><th>Does</th></tr></thead><tbody><tr><td>9</td><td>Delete (Logic's Delete key command)</td></tr><tr><td>10 / 11</td><td><em>Clip tools: use Logic</em> for Double / Halve; Logic exposes no API for them</td></tr><tr><td>12 / 13</td><td><em>Rec: use Record</em> for recording N bars; use Logic's Record button</td></tr><tr><td>14</td><td>Quantize (Logic's Quantize key command)</td></tr><tr><td>15</td><td>Back to Arrangement (the script's <em>To Arranger</em> key command)</td></tr><tr><td>16</td><td>Back: closes the Clip tools page</td></tr></tbody></table></div>
+<p>Plain bottom-row taps without <kbd>Oct-</kbd> keep doing the chosen sub-mode action. The pad names on the Clip tools page (Delete, Double, Halve, Rec 4 bars, Rec 8 bars, Quantize, To arr., Back) show what each pad does when held with the modifier.</p>
+<h2 id="the-clips-screen">The Clips screen</h2>
+<p>With a keyboard that has the Clips screen (firmware 0.90.14 or newer), <kbd>SEQ</kbd> in Play visits <strong>Clips</strong>: <strong>Device → Clips → Mixer → Overview → Device</strong>. The screen shows the 8 × 2 clip grid the pads launch, with clip colours, names, playing and queued states, and the selected track; the header reads <em>Clips</em> and <em>Scenes 1-2</em>. <kbd>Left</kbd> / <kbd>Right</kbd> move the selected scene (Scene Prev / Scene Next).</p>
+<p>Logic gives a control-surface script only limited Live Loops feedback: the script reads the selected track's first two Live Loops rows and puts them in the grid; cells Logic has not reported stay dark. Open Logic's <strong>Live Loops</strong> window so Logic publishes the cells you want to launch. Clip progress bars and clip-level actions (recording N bars, double, halve) are not available to the script; use Logic for those.</p>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>Play mode lasts until you toggle back to Produce, change projects, or restart Logic. Leaving Play from the Clips screen returns to the Device view.</li><li>The clip grid and the Clips screen are tested against the firmware decoder and a model of Logic's feedback; Live Loops on a unit is still being checked. If a clip launches or lights differently in your project, tell us what you saw.</li></ul>
+    <p class="pager"><a href="../logic-device/">← Device view</a><a class="next" href="../logic-mixer/">Mixer view →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

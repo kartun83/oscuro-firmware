@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape, mix, record, browse, navigate · Oscuro DAW manual</title>
+<meta name="description" content="Five everyday jobs, step by step, with the controls from the chapters before.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Shape, mix, record, browse, navigate · Oscuro DAW manual">
+<meta property="og:description" content="Five everyday jobs, step by step, with the controls from the chapters before.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/reaper/reaper-workflows/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/reaper/reaper-workflows/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">REAPER</a> · Workflows</p>
+  <h1><span class="ch-num">15</span> Shape, mix, record, browse, navigate</h1>
+  <p class="lead">Five everyday jobs, step by step, with the controls from the chapters before.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-reaper-manual.pdf" download>Download the REAPER PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for REAPER</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../reaper-setup/">4. Set up REAPER</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../reaper-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../reaper-device/">8. Device view</a></li>
+    <li><a href="../reaper-mixer/">9. Mixer view</a></li>
+    <li><a href="../reaper-overview/">10. Overview</a></li>
+    <li><a href="../reaper-browser/">11. Browser</a></li>
+    <li><a href="../reaper-play/">12. Play and Produce</a></li>
+    <li><a href="../harmony/">13. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">14. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="./" aria-current="page">15. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="../reaper-settings/">16. Settings</a></li>
+    <li><a href="../reaper-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../reaper-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="shape-a-sound">Shape a sound</h2>
+<p>Click the instrument's FX window (or just select its track). The knobs show its first eight parameters; <kbd>Left</kbd> / <kbd>Right</kbd> page through the rest. For the parameters you use most, tick <em>Param → Show in track controls</em> in the FX window: they become the <strong>Pinned</strong> page. For a plug-in you use every day, write its pages into <code>oscuro_reaper.ini</code> once (<em>Settings</em>).</p>
+<h2 id="mix">Mix</h2>
+<p>Tap <kbd>SEQ</kbd> for the Mixer: pans on K1-K8, send 1 on K9-K16, volumes on the faders, four at a time (<kbd>Left</kbd> / <kbd>Right</kbd> moves the window). The bottom pads mute; <kbd>Oct-</kbd> + pad 10 makes them solo. Select a track in REAPER and the screen goes there.</p>
+<h2 id="record">Record</h2>
+<p>Arm the track with <kbd>Oct-</kbd> + <kbd>SEQ REC</kbd>, then <kbd>SEQ REC</kbd>. With a time selection, switch <code>Punch</code> onto a transport pad (<em>Settings</em>) and record only inside it. Set the track's automation mode to <em>Touch</em> and the knobs and faders write automation while you move them.</p>
+<h2 id="add-an-effect">Add an effect</h2>
+<p>Hold <kbd>Oct-</kbd> and hold <kbd>SEQ</kbd>: turn K3 to <em>Effects</em>, K1 to the effect, <kbd>Right</kbd>. It goes in after the FX on the knobs and lands on the knobs itself.</p>
+<h2 id="navigate">Navigate</h2>
+<p>In the Overview, <kbd>Left</kbd> / <kbd>Right</kbd> move a bar, <kbd>Oct-</kbd> four; K2 moves the position, K3 / K4 set the loop. <kbd>Oct-</kbd> + pads 3 / 4 jump between markers anywhere; <kbd>Oct-</kbd> + pad 5 drops one.</p>
+    <p class="pager"><a href="../../keyboard-features/">← Scale, Chord, Arp, Note Repeat, sequencer, clock</a><a class="next" href="../reaper-settings/">Settings →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

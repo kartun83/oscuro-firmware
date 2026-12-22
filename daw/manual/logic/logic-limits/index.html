@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Logic does not offer · Oscuro DAW manual</title>
+<meta name="description" content="Logic&#x27;s control-surface API gives a script its items, feedback numbers and text, and a one-shot timer. It does not expose everything the Bitwig, Live and FL Studio scripts use. Where Logic has nothing, the Logic Pro script leaves the feature out rather than pretending it works:">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="What Logic does not offer · Oscuro DAW manual">
+<meta property="og:description" content="Logic&#x27;s control-surface API gives a script its items, feedback numbers and text, and a one-shot timer. It does not expose everything the Bitwig, Live and FL Studio scripts use. Where Logic has nothing, the Logic Pro script leaves the feature out rather than pretending it works:">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-limits/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-limits/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Reference</p>
+  <h1><span class="ch-num">15</span> What Logic does not offer</h1>
+  <p class="lead">Logic's control-surface API gives a script its items, feedback numbers and text, and a one-shot timer. It does not expose everything the Bitwig, Live and FL Studio scripts use. Where Logic has nothing, the Logic Pro script leaves the feature out rather than pretending it works:</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../logic-setup/">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../logic-device/">8. Device view</a></li>
+    <li><a href="../logic-clips/">9. Play, Produce and the clip grid</a></li>
+    <li><a href="../logic-mixer/">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="./" aria-current="page">15. What Logic does not offer</a></li>
+    <li><a href="../logic-settings/">16. Script settings</a></li>
+    <li><a href="../logic-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <div class="tbl"><table><thead><tr><th>Feature</th><th>In the Logic Pro script</th></tr></thead><tbody><tr><td>Browser (presets, lists, preview, loading devices)</td><td>Not available. Holding <kbd>SEQ</kbd> does nothing; Logic exposes no browser list to scripts. Load devices and presets in Logic</td></tr><tr><td>Device chain step (<kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>)</td><td>Not available. Device view switches Smart Controls pages with <kbd>Left</kbd> / <kbd>Right</kbd>; the focused plug-in is chosen in Logic</td></tr><tr><td>Device switches, drum pads, step sequencer, key lanes, Simpler slices, Looper, rack variations</td><td>Not available. Pad bank B stays track pads (or the Play clip grid)</td></tr><tr><td>Project scale sync</td><td>Not available. The script sends an empty SCALE; the keyboard keeps its own scale for the Harmony Helper and Scale mode</td></tr><tr><td>Modulation ticks (<code>CELL_MOD</code>, <em>Show modulation</em>)</td><td>Not available. Logic sends no modulation readout</td></tr><tr><td>Project name and time signature</td><td>Not available. The Overview shows the project position in 4/4 without a name</td></tr><tr><td>Groove / swing amount, cue mix, metronome volume, stem tracks, punch / cycle toggles, track automation mode as a knob</td><td>Not available as cells or knobs; the Overview knobs are Smart Controls and the Logic globals listed in <em>Overview</em></td></tr><tr><td>Script preferences panel</td><td>Not available. The Logic script has fixed choices; see <em>Script settings</em> for the advanced <code>config.lua</code> constants</td></tr><tr><td>Clip progress bars, clip colour grid, clip recording of N bars, double / halve, duplicate, new-clip length</td><td>Not available. The Play clip grid and Clips screen show what Logic reports; clip edits and recording lengths stay in Logic's Live Loops and Edit menus</td></tr><tr><td>Capture MIDI pad, count-in pad, marker pads, loop / punch buttons</td><td>No dedicated pad chords. The script declares Logic key commands for them where available, but only the buttons and chords in this manual trigger them</td></tr><tr><td>Fine knob steps (256 / 1024)</td><td>Not exposed as a setting; Logic's relative decoding sets the step</td></tr><tr><td>Fader <em>Jump</em> mode</td><td>Not exposed as a setting; soft takeover is always on</td></tr><tr><td>Keyboard step sequencer on <kbd>SEQ</kbd></td><td>No setting to hand <kbd>SEQ</kbd> back; it always cycles the screen views</td></tr></tbody></table></div>
+<p>The chapters for the keyboard's own features (<em>Harmony Helper</em>, <em>Scale, Chord, Arp, Note Repeat, sequencer, clock</em>) still apply: those features run on the keyboard and send ordinary MIDI into Logic.</p>
+    <p class="pager"><a href="../logic-workflows/">← Shape, mix, record, perform, navigate</a><a class="next" href="../logic-settings/">Script settings →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Device view · Oscuro DAW manual</title>
+<meta name="description" content="Shape the selected track&#x27;s sound without the mouse. K1-K8 are the track&#x27;s Smart Controls; K9-K16 are the focused plug-in&#x27;s parameters. The screen shows each knob&#x27;s name and value as Logic writes them.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Device view · Oscuro DAW manual">
+<meta property="og:description" content="Shape the selected track&#x27;s sound without the mouse. K1-K8 are the track&#x27;s Smart Controls; K9-K16 are the focused plug-in&#x27;s parameters. The screen shows each knob&#x27;s name and value as Logic writes them.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-device/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-device/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Views</p>
+  <h1><span class="ch-num">8</span> Device view</h1>
+  <p class="lead">Shape the selected track's sound without the mouse. K1-K8 are the track's <strong>Smart Controls</strong>; K9-K16 are the focused plug-in's parameters. The screen shows each knob's name and value as Logic writes them.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../logic-setup/">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="./" aria-current="page">8. Device view</a></li>
+    <li><a href="../logic-clips/">9. Play, Produce and the clip grid</a></li>
+    <li><a href="../logic-mixer/">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="../logic-limits/">15. What Logic does not offer</a></li>
+    <li><a href="../logic-settings/">16. Script settings</a></li>
+    <li><a href="../logic-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="getting-there">Getting there</h2>
+<p>The Device view is where every session starts. From another view tap <kbd>SEQ</kbd> until the left of the status bar reads <strong>Device</strong>. In Play the same view has the clip grid on pad bank B and its knobs act as the Mixer's.</p>
+<h2 id="what-the-screen-shows">What the screen shows</h2>
+<ul><li><strong>Status bar:</strong> left <strong>Device</strong> (or <strong>Play</strong> in Play mode); middle <strong>Logic Pro</strong>.</li><li><strong>Page line:</strong> <strong>Smart 1-8</strong> or <strong>Smart 9-16</strong>, the Smart Controls page the knobs are on (it takes the middle of the status bar).</li><li><strong>Knob cells K1-K8:</strong> Smart Controls 1-8 of the selected track.</li><li><strong>Knob cells K9-K16:</strong> the focused plug-in's parameters 1-8.</li><li><strong>Selected track</strong> along the bottom: its colour, its name and <strong>M</strong>, <strong>S</strong>, <strong>R</strong> lit when on.</li></ul>
+<p>An empty cell has no parameter in that slot and its knob does nothing.</p>
+<h2 id="the-controls">The controls</h2>
+<div class="tbl"><table><thead><tr><th>Control</th><th>In the Device view</th></tr></thead><tbody><tr><td>K1-K8</td><td>The selected track's <strong>Smart Controls</strong> (page 1 or 2)</td></tr><tr><td>K9-K16 (<kbd>Knob Bank</kbd> B)</td><td>The <strong>focused plug-in's</strong> parameters 1-8</td></tr><tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>Switch the Smart Controls page: <strong>Smart 1-8</strong> / <strong>Smart 9-16</strong></td></tr><tr><td><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></td><td>Shows a reminder: change plug-ins in Logic's plug-in window. The script cannot step through devices</td></tr><tr><td>Pad bank B</td><td>Tracks (or the Play grid; see <em>Play, Produce and the clip grid</em>)</td></tr><tr><td>Hold <kbd>SEQ</kbd></td><td>Nothing in Logic (no Browser)</td></tr></tbody></table></div>
+<p>Knob clicks reach Logic as relative control-surface steps; Logic's own relative decoding sets how far one click moves a parameter. There is no fine-step setting in the Logic script, and Logic reports no modulation to scripts, so the arcs show no modulation tick.</p>
+<h2 id="smart-controls">Smart Controls</h2>
+<p>K1-K8 are the <strong>Smart Controls</strong> of the selected track: whatever Logic's Smart Controls screen puts in the eight knobs. Logic has two pages of eight Smart Controls; <kbd>Left</kbd> or <kbd>Right</kbd> switches between <strong>Smart 1-8</strong> and <strong>Smart 9-16</strong> (the page line above the cells shows which). The names and value texts come from Logic through its label and text feedback, so they follow the parameter set Logic shows for the track and device.</p>
+<p>In <strong>Produce</strong>, the Device view starts on Smart 1-8. In <strong>Play</strong>, the Device view's knobs act as the Mixer's: K1-K8 pan and K9-K16 send 1 of the eight tracks.</p>
+<h2 id="plug-in-parameters">Plug-in parameters</h2>
+<p>K9-K16 (<kbd>Knob Bank</kbd> B) are the first eight parameters of the <strong>focused plug-in</strong> in Logic. Logic chooses the focused plug-in slot for the selected track; the script cannot change it or step to another plug-in. To reach another plug-in, open it in Logic's plug-in window so Logic focuses it; then K9-K16 and their cells show that plug-in's parameters.</p>
+<h2 id="what-logic-does-not-offer-to-this-script">What Logic does not offer to this script</h2>
+<ul><li><strong>Device chain:</strong> no previous / next device or insert. <kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd> only shows the reminder.</li><li><strong>Device pads:</strong> pad bank B never becomes switches, drum pads, steps, slices or variations in Logic; it stays track pads or the Play grid.</li><li><strong>Browser:</strong> holding <kbd>SEQ</kbd> does nothing; Logic exposes no Browser list to scripts.</li><li><strong>Modulation:</strong> Logic sends no modulation readout, so the knobs show no modulation tick.</li><li><strong>Fine steps:</strong> no 256 / 1024-step setting; Logic decodes the knob's relative clicks itself.</li></ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>The Smart Controls names and values need Logic's label and feedback text; select the track in the top row (or in Logic) and its cells follow it.</li><li>The selected track's faders are on Fader Bank B in every view (<em>Controls that work in every view</em>); the Mixer view shows all eight strips (<em>Mixer view</em>).</li></ul>
+    <p class="pager"><a href="../../who-wins/">← When the keyboard&#x27;s own pages take over</a><a class="next" href="../logic-clips/">Play, Produce and the clip grid →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

@@ -76,7 +76,7 @@
 <p>By default the keyboard shows up as <strong>one</strong> USB MIDI port, <em>SMK-37 Oscuro USB</em>. Keys, pads and the DAW link share it, and the script sorts them out. This is the simplest setup and works out of the box.</p>
 <p>For separate recording of keys and pads, set <strong>Globe → DAW &amp; USB → USB Ports → Split</strong> and restart the keyboard. It then shows up as three ports:</p>
 <div class="tbl"><table><thead><tr><th>Port</th><th>Carries</th><th>In Live</th></tr></thead><tbody><tr><td>Keys</td><td>keys, knobs and faders outside a script, wheels, arpeggiator, melodic sequencer tracks</td><td><em>Track: On</em>, <em>Remote: Off</em></td></tr><tr><td>Pads</td><td>pads (and the Harmony Helper's chords), Note Repeat, the drum track</td><td><em>Track: On</em>, <em>Remote: Off</em></td></tr><tr><td>DAW</td><td>the Oscuro DAW protocol</td><td>the input and output of the SMK37_Oscuro control surface</td></tr></tbody></table></div>
-<p>With <em>Split</em>, record the keys on one instrument track and the pads (drums, Harmony chords) on another, as if they were two instruments.</p>
+<p>With <em>Split</em>, record the keys on one instrument track and the pads (drums, Harmony chords) on another, as if they were two instruments. With Logic Pro the 0.91.x keyboard tested with the script shows its single port, <strong>SMK-37 Oscuro USB</strong>, also with <em>USB Ports: Split</em>; use it for the surface's input and output (the script's <code>PORT</code> constant must match the endpoint name; see <em>Script settings</em>).</p>
 <h2 id="bluetooth-midi-daw-bt">Bluetooth MIDI (DAW BT)</h2>
 <ol><li>Tap <kbd>BT</kbd>. The first start shows <em>Starting Bluetooth…</em>; the screen then says <em>On (advertising)</em>.</li><li>Pair <strong>SMK-37 Oscuro BLE</strong> in your computer's MIDI setup. On a Mac: <em>Audio MIDI Setup → Window → Show MIDI Studio → Bluetooth</em>, then <strong>Connect</strong>.</li><li>In Live, choose <em>SMK-37 Oscuro BLE</em> as the SMK37_Oscuro control surface's input and output (<em>Settings → Link, Tempo &amp; MIDI</em>).</li></ol>
 <p>The whole DAW session runs over Bluetooth: screens, knobs, pads and transport. The keyboard needs no USB cable at all, so it can run from a power bank. It uses one link at a time: the one the DAW connected on last; traffic for the script on the other link is ignored while it lasts.</p>
@@ -92,7 +92,7 @@
 
 </main>
 <footer><div class="wrap foot">
-  <span class="foot-brand">Oscuro 0.90</span>
+  <span class="foot-brand">Oscuro 0.91</span>
   <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
 </div>
 <div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>

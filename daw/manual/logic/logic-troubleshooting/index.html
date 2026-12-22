@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting · Oscuro DAW manual</title>
+<meta name="description" content="Most problems come down to which firmware is running, whether Logic matched the script to the keyboard&#x27;s port, or a keyboard page holding the controls. Start at the top.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Troubleshooting · Oscuro DAW manual">
+<meta property="og:description" content="Most problems come down to which firmware is running, whether Logic matched the script to the keyboard&#x27;s port, or a keyboard page holding the controls. Start at the top.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-troubleshooting/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-troubleshooting/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Reference</p>
+  <h1><span class="ch-num">17</span> Troubleshooting</h1>
+  <p class="lead">Most problems come down to which firmware is running, whether Logic matched the script to the keyboard's port, or a keyboard page holding the controls. Start at the top.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../logic-setup/">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../logic-device/">8. Device view</a></li>
+    <li><a href="../logic-clips/">9. Play, Produce and the clip grid</a></li>
+    <li><a href="../logic-mixer/">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="../logic-limits/">15. What Logic does not offer</a></li>
+    <li><a href="../logic-settings/">16. Script settings</a></li>
+    <li><a href="./" aria-current="page">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="the-screen-never-changes-to-the-device-view">The screen never changes to the Device view</h2>
+<p>The script has not reached Logic's session.</p>
+<ol><li><strong>Is Oscuro running?</strong> Tap <kbd>Globe</kbd> → About. It should show <strong>DAW</strong> (or <strong>DAW BT</strong>). On M-Vave's firmware the Logic Pro script waits and does nothing; use M-Vave's stock support there.</li><li><strong>Is the script in the right folder?</strong> The file must be <code>/Library/Audio/MIDI Device Scripts/Kartun/SMK-37 Oscuro USB.device/config.lua</code> (with <code>icon.png</code> beside it). Logic matches the script to the keyboard's CoreMIDI manufacturer <strong>Kartun</strong> and model <strong>SMK-37 Oscuro USB</strong>; a folder named <code>Oscuro.device</code> or placed under <code>Oscuro/</code> is not matched. Quit Logic and start it again after copying.</li><li><strong>Is the surface there?</strong> <em>Logic Pro → Control Surfaces → Setup…</em>: <strong>SMK-37 Oscuro USB</strong> with <strong>Input</strong> and <strong>Output</strong> both <strong>SMK-37 Oscuro USB</strong>. If it is missing, click <strong>+</strong> and add it; if Logic warns that the port is missing, replug the keyboard and choose the port again.</li><li><strong>Remove stale surfaces.</strong> Delete old <em>Oscuro</em>, <em>Oscuro Keyboard Spike</em>, <em>Oscuro Role Spike</em> or Mackie Control entries on the keyboard's port.</li><li><strong>Only one host.</strong> Stop the MCU/Logic bridge, close the web installer and the preset editor, and disable M-Vave's stock script or controller on the same port.</li><li><strong>Check the Version column.</strong> Setup shows the script version <strong>1.0.0</strong>, not the keyboard firmware; check <kbd>Globe</kbd> → About for the firmware. If the script does not appear in the add list, the folder is in the wrong place or nested too deep.</li></ol>
+<h2 id="the-keyboard-says-no-host-or-the-screen-stays-on-its-own-page">The keyboard says NO HOST, or the screen stays on its own page</h2>
+<p>Logic and the script have not completed a session. Check the surface's ports and that the keyboard runs the DAW or DAW BT build. Logic scans scripts at launch: after copying or updating the script, quit and reopen Logic. If the keyboard was restarted or the cable came out, Logic reconnects when the keyboard answers again; if it does not, choose the surface's port again or restart Logic.</p>
+<h2 id="knobs-pads-or-seq-do-the-wrong-thing">Knobs, pads or <kbd>SEQ</kbd> do the wrong thing</h2>
+<ul><li><strong>Two surfaces or an old script instance.</strong> One port should carry only <strong>SMK-37 Oscuro USB</strong>. Remove stale surfaces. Logic can keep an old script instance alive after you open the Control Surfaces window; quitting and reopening Logic clears it.</li><li><strong>A keyboard page is open.</strong> While Globe settings, a SCALE / ARP / CHORD list, Note Repeat or the Harmony Helper is up, the knobs and <kbd>Left</kbd> / <kbd>Right</kbd> belong to it. Close it.</li><li><strong>The pads play notes instead of tracks.</strong> You are on pad bank A. Press <kbd>Knob Bank</kbd> and <kbd>Fader Bank</kbd> together for bank B.</li><li><strong>The pads show the clip grid.</strong> You are in Play: <kbd>Oct-</kbd> + top pad 5 toggles back to Produce.</li><li><strong>The bottom row does the wrong action.</strong> Hold <kbd>Oct-</kbd> + pad 9-13 to choose Mute, Solo, Arm, Stop or Launch; hold the Shift pad to see the choices lit.</li><li><strong>Holding <kbd>SEQ</kbd> does nothing.</strong> Expected: Logic exposes no Browser to scripts; a tap changes the view.</li><li><strong><kbd>SEQ</kbd> does not open the keyboard's sequencer.</strong> The Logic Pro script always gives <kbd>SEQ</kbd> to the screen views; there is no setting for the firmware sequencer.</li><li><strong><kbd>Left</kbd> / <kbd>Right</kbd> in Device only shows a message.</strong> Expected: Logic gives scripts no device-chain step; use Logic's plug-in window.</li></ul>
+<h2 id="a-fader-does-nothing">A fader does nothing</h2>
+<p>Soft takeover: the fader waits until it passes the track's volume. In the Mixer move it toward <strong>F2^</strong> (up) or <strong>F2v</strong> (down); with newer firmware the cell is dim and the keyboard holds the fader until it reaches the value. Move the fader through the value to take over. The selected-track faders on Fader Bank B also wait.</p>
+<h2 id="tempo">Tempo</h2>
+<p><kbd>Oct-</kbd> + K8 or K16 changes Logic's tempo in 1 BPM clicks; 0.1 BPM steps need Logic itself. K9 in the Overview is the tempo knob as well. If the tempo cell does not move, Logic has not answered with the new tempo text yet; check that the track is selected and the surface's ports are right.</p>
+<h2 id="keys-play-twice-or-not-at-all">Keys play twice, or not at all</h2>
+<p>The script passes keys, wheels and pad bank A through unchanged. With <em>USB Ports: Split</em>, check Logic's MIDI input settings for the keyboard's Keys and Pads ports; with <em>One</em>, the single port carries notes and the DAW protocol together. If notes arrive twice, another script or MIDI input is also routing the keyboard. If no track sounds, select a software instrument track and check Logic's MIDI input settings.</p>
+<h2 id="the-keyboard-restarted-or-the-cable-came-out">The keyboard restarted, or the cable came out</h2>
+<p>The script notices when the keyboard answers again and sends it everything again (HELLO / HELLO_ACK). The keyboard drops the script's controls two seconds after the link goes quiet, so nothing is left hanging. If the screen stays on the keyboard's own view, restart Logic or re-select the surface's port.</p>
+<h2 id="reporting-a-problem">Reporting a problem</h2>
+<p>Note the keyboard firmware (<kbd>Globe</kbd> → About), the script version (Setup shows <strong>1.0.0</strong>), what you did and what you expected. A test build can also save a diagnostics report (<code>TESTING.md</code> in the package). For script problems on Logic Pro 13, Logic's hidden Lua log can be turned on with <code>defaults write com.apple.logic10 LUA_DEBUG -int 1</code> before starting Logic and removed afterwards with <code>defaults delete com.apple.logic10 LUA_DEBUG</code>; include the log lines that mention <code>LUA:</code>. If you need the keyboard working right away, put M-Vave's firmware back with the installer.</p>
+    <p class="pager"><a href="../logic-settings/">← Script settings</a><a class="next" href="../logic-quick-reference/">Quick-reference card →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

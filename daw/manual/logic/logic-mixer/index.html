@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixer view · Oscuro DAW manual</title>
+<meta name="description" content="Balance eight tracks at a time without the mouse. Four faders set track volumes four at a time, the knobs pan and send, and the pads mute, solo and arm while the screen shows the strips and their meters.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Mixer view · Oscuro DAW manual">
+<meta property="og:description" content="Balance eight tracks at a time without the mouse. Four faders set track volumes four at a time, the knobs pan and send, and the pads mute, solo and arm while the screen shows the strips and their meters.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-mixer/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-mixer/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Views</p>
+  <h1><span class="ch-num">10</span> Mixer view</h1>
+  <p class="lead">Balance eight tracks at a time without the mouse. Four faders set track volumes four at a time, the knobs pan and send, and the pads mute, solo and arm while the screen shows the strips and their meters.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../logic-setup/">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../logic-device/">8. Device view</a></li>
+    <li><a href="../logic-clips/">9. Play, Produce and the clip grid</a></li>
+    <li><a href="./" aria-current="page">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="../logic-limits/">15. What Logic does not offer</a></li>
+    <li><a href="../logic-settings/">16. Script settings</a></li>
+    <li><a href="../logic-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="getting-there">Getting there</h2>
+<p>Tap <kbd>SEQ</kbd> until the left of the status bar reads <strong>Mixer</strong> (Produce: Device → Mixer → Overview; Play adds Clips before Mixer). The middle of the status bar reads <strong>Tracks 1-8</strong>.</p>
+<h2 id="what-the-screen-shows">What the screen shows</h2>
+<p>Eight strips of the current bank of eight tracks, starting from Logic's first track (use <kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd> or the top-row bank pads for the next eight):</p>
+<ul><li><strong>Colour line and name</strong> of each track;</li><li><strong>Volume bar</strong> and a <strong>level meter</strong> that moves while Logic plays (about ten updates a second);</li><li><strong>Three squares:</strong> mute (yellow), solo (blue), arm (red), lit while the switch is on;</li><li><strong>F1-F4</strong> under the four strips the faders move;</li><li>the <strong>selected track</strong> framed in the accent colour, with its name and volume written along the bottom.</li></ul>
+<p>Logic supplies names, colours, switches, volumes and meters through its control-surface feedback. Logic's own mixer window stays the authority for pan, send values and automation.</p>
+<h2 id="the-controls">The controls</h2>
+<div class="tbl"><table><thead><tr><th>Control</th><th>In the Mixer view</th></tr></thead><tbody><tr><td>Faders 1-4</td><td>Volume of the strips marked F1-F4</td></tr><tr><td><kbd>Left</kbd> / <kbd>Right</kbd></td><td>Move the faders to the other four strips; past the edge, to the next / previous eight tracks</td></tr><tr><td><kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd></td><td>Jump eight tracks back / forward (the fader window stays on its half)</td></tr><tr><td>K1-K8</td><td>Pan of strips 1-8</td></tr><tr><td>K9-K16 (<kbd>Knob Bank</kbd> B)</td><td>Send 1 of strips 1-8</td></tr><tr><td>Fader Bank B</td><td>The selected track's Volume, Pan, Send 1, Send 2 (in every view)</td></tr></tbody></table></div>
+<p>The screen does not draw pan or send values; watch Logic's mixer while you set them. Pan and send drive Logic's own pan and send 1 on each channel strip.</p>
+<h2 id="soft-takeover">Soft takeover</h2>
+<p>A fader never makes a volume jump. A fader that does not sit at the track's current volume waits until you move it across that value, then takes over. While it waits:</p>
+<ul><li>in the Mixer view the cell shows <strong>F2^</strong> (move fader 2 up) or <strong>F2v</strong> (move it down);</li><li>with protocol 1.4 firmware the keyboard holds faders 1-4 itself and draws the cell dim while it waits; no arrow is needed;</li><li>in the other views a fader move shows a short message instead ("Bass: -4.8 dB (move up)").</li></ul>
+<p>The Logic script always uses soft takeover; there is no <em>Jump</em> preference. The selected-track faders on Fader Bank B also wait for pick-up.</p>
+<h2 id="mute-solo-and-arm-from-the-pads">Mute, solo and arm from the pads</h2>
+<p>Pad bank B works as everywhere: the top row selects tracks, the bottom row does the chosen action. Hold <kbd>Oct-</kbd> (or the Shift pad) and tap pad 9 (<strong>Mute</strong>), 10 (<strong>Solo</strong>), 11 (<strong>Arm</strong>), 12 (<strong>Stop</strong>, Logic's Stop All Clips command) or 13 (<strong>Launch</strong>, starts the first Live Loops row of the track). While the Shift pad is held the bottom row shows the five choices lit.</p>
+<h2 id="a-mixing-pass">A mixing pass</h2>
+<ol><li>Tap <kbd>SEQ</kbd> to <strong>Mixer</strong> and start playback with <kbd>SEQ PLAY</kbd>.</li><li>Pull faders 1-4 through their tracks' levels. Each fader takes over as it passes the volume; set the balance of tracks 1-4.</li><li>Press <kbd>Right</kbd> for tracks 5-8 (and <kbd>Right</kbd> again for the next eight), or <kbd>Oct-</kbd> + pads 1 / 2 to change track bank.</li><li>Turn K1-K8 to place tracks in the stereo field; switch <kbd>Knob Bank</kbd> to B and use K9-K16 for send 1.</li><li>Hold <kbd>Oct-</kbd> and tap pad 10 (<strong>Solo</strong>) to check tracks one at a time.</li><li>Select a track with its top-row pad (or in Logic) and switch <kbd>Fader Bank</kbd> to B: faders 1-4 now set its Volume, Pan, Send 1 and Send 2.</li></ol>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>The strips show the current eight-track bank; the selected track is framed wherever it is in the bank. Selecting a track in Logic does not move the bank by itself: use <kbd>Oct-</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd> or the top-row bank pads.</li><li>In Produce the top row selects tracks and the bottom row performs the chosen action; the pads do not become clips in this view.</li><li>In <strong>Play</strong>, pad bank B in the Mixer view becomes the clip grid (<em>Play, Produce and the clip grid</em>); the faders and knobs stay as above.</li></ul>
+    <p class="pager"><a href="../logic-clips/">← Play, Produce and the clip grid</a><a class="next" href="../logic-overview/">Overview →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

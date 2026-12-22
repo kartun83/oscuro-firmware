@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up REAPER · Oscuro DAW manual</title>
+<meta name="description" content="Oscuro for REAPER is a REAPER extension: one file, reaper_oscuro.dylib on a Mac, in the folder reaper of the DAW package. You copy it once into REAPER&#x27;s UserPlugins folder; there is nothing to choose in REAPER&#x27;s preferences. It works the same on the SMK-37 Elite and the SMK-37 Pro.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Set up REAPER · Oscuro DAW manual">
+<meta property="og:description" content="Oscuro for REAPER is a REAPER extension: one file, reaper_oscuro.dylib on a Mac, in the folder reaper of the DAW package. You copy it once into REAPER&#x27;s UserPlugins folder; there is nothing to choose in REAPER&#x27;s preferences. It works the same on the SMK-37 Elite and the SMK-37 Pro.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/reaper/reaper-setup/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/reaper/reaper-setup/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">REAPER</a> · Getting started</p>
+  <h1><span class="ch-num">4</span> Set up REAPER</h1>
+  <p class="lead">Oscuro for REAPER is a REAPER <strong>extension</strong>: one file, <code>reaper_oscuro.dylib</code> on a Mac, in the folder <code>reaper</code> of the DAW package. You copy it once into REAPER's <code>UserPlugins</code> folder; there is nothing to choose in REAPER's preferences. It works the same on the SMK-37 Elite and the SMK-37 Pro.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-reaper-manual.pdf" download>Download the REAPER PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for REAPER</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="./" aria-current="page">4. Set up REAPER</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../reaper-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../reaper-device/">8. Device view</a></li>
+    <li><a href="../reaper-mixer/">9. Mixer view</a></li>
+    <li><a href="../reaper-overview/">10. Overview</a></li>
+    <li><a href="../reaper-browser/">11. Browser</a></li>
+    <li><a href="../reaper-play/">12. Play and Produce</a></li>
+    <li><a href="../harmony/">13. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">14. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../reaper-workflows/">15. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="../reaper-settings/">16. Settings</a></li>
+    <li><a href="../reaper-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../reaper-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <blockquote><p><strong>Written for REAPER 7.</strong> REAPER 6 runs it too, without the FX browser and with a simpler idea of which FX window has the focus.</p></blockquote>
+<h2 id="install-the-extension">Install the extension</h2>
+<ol><li>Quit REAPER.</li><li>In REAPER, <em>Options → Show REAPER resource path in explorer/finder</em> shows REAPER's own folder. Copy <code>reaper_oscuro.dylib</code> into its <strong>UserPlugins</strong> folder (create it if it is missing).</li><li>Start REAPER with the keyboard connected.</li></ol>
+<p>When the extension reaches the keyboard, the screen turns to the <strong>Device</strong> view within a second or two. The DAW package has a Mac build (Apple silicon and Intel). For Windows or Linux, build it from <code>reaper/source</code> (see <code>reaper/README.md</code> in the package).</p>
+<p>If REAPER does not load a downloaded file on a Mac, remove the download mark in Terminal, in the UserPlugins folder: <code>xattr -d com.apple.quarantine reaper_oscuro.dylib</code>.</p>
+<h2 id="the-keyboard-s-midi-ports">The keyboard's MIDI ports</h2>
+<p>The extension finds the keyboard by its port name, <em>SMK-37 Oscuro</em>, and opens the port itself:</p>
+<ul><li><strong>USB Ports: One</strong> (<em>SMK-37 Oscuro USB</em>): keep the port enabled as an input in <em>Preferences → Audio → MIDI Inputs</em> so the keys play your tracks. If the screen stays dark, enable the port under <em>MIDI Outputs</em> too: when REAPER holds the port, the extension talks through REAPER's own input and output.</li><li><strong>USB Ports: Split</strong>: the extension uses the <strong>DAW</strong> port; enable the <strong>Keys</strong> and <strong>Pads</strong> ports as REAPER inputs. The DAW port can stay disabled in REAPER.</li><li><strong>Bluetooth</strong> (<em>SMK-37 Oscuro BLE</em>): enable it as input and output in REAPER and set <code>budget = 120</code> (<em>Settings</em>).</li></ul>
+<p>To use other ports, name them with <code>input</code> and <code>output</code> (<em>Settings</em>).</p>
+<h2 id="two-actions">Two actions</h2>
+<p>The extension adds two actions to REAPER's action list (<em>Actions → Show action list</em>, search "Oscuro"); give them a key or toolbar button if you like:</p>
+<div class="tbl"><table><thead><tr><th>Action</th><th>Does</th></tr></thead><tbody><tr><td><em>Oscuro: Reload settings</em></td><td>Reads <code>oscuro_reaper.ini</code> again (after you edit it)</td></tr><tr><td><em>Oscuro: Reconnect the keyboard</em></td><td>Closes the ports and finds the keyboard again (after you plug it in again, or switch between USB and Bluetooth)</td></tr></tbody></table></div>
+<h2 id="messages">Messages</h2>
+<p>The extension writes its problems to REAPER's console (<em>View → Show console</em>), each starting with <em>Oscuro:</em>: a keyboard that does not answer, a settings line it does not understand, an FX page parameter it cannot find.</p>
+<h2 id="smk-37-elite-and-smk-37-pro">SMK-37 Elite and SMK-37 Pro</h2>
+<p>Both keyboards run the same Oscuro firmware, show the same ports and have the same controls, so everything in this manual applies to both. A keyboard still on <strong>M-Vave's firmware</strong> does not answer; after a few seconds the console says so. Install Oscuro first.</p>
+    <p class="pager"><a href="../connect/">← Connect: USB and Bluetooth</a><a class="next" href="../screen/">Reading the screen →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

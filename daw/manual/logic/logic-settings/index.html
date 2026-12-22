@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Script settings · Oscuro DAW manual</title>
+<meta name="description" content="Logic has no preference panel for Lua control-surface scripts, and the SMK-37 Oscuro Logic script has no user settings file. Its behaviour is fixed:">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Script settings · Oscuro DAW manual">
+<meta property="og:description" content="Logic has no preference panel for Lua control-surface scripts, and the SMK-37 Oscuro Logic script has no user settings file. Its behaviour is fixed:">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-settings/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/logic/logic-settings/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">Logic</a> · Reference</p>
+  <h1><span class="ch-num">16</span> Script settings</h1>
+  <p class="lead">Logic has no preference panel for Lua control-surface scripts, and the SMK-37 Oscuro Logic script has no user settings file. Its behaviour is fixed:</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for Logic Pro</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../logic-setup/">4. Set up Logic Pro</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../logic-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../logic-device/">8. Device view</a></li>
+    <li><a href="../logic-clips/">9. Play, Produce and the clip grid</a></li>
+    <li><a href="../logic-mixer/">10. Mixer view</a></li>
+    <li><a href="../logic-overview/">11. Overview</a></li>
+    <li><a href="../harmony/">12. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">13. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../logic-workflows/">14. Shape, mix, record, perform, navigate</a></li>
+    <li><a href="../logic-limits/">15. What Logic does not offer</a></li>
+    <li><a href="./" aria-current="page">16. Script settings</a></li>
+    <li><a href="../logic-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../logic-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <div class="tbl"><table><thead><tr><th>Choice</th><th>Fixed in the Logic script</th><th>Why</th></tr></thead><tbody><tr><td><kbd>SEQ</kbd> button</td><td>Screen views always</td><td>Logic exposes no Browser and no keyboard sequencer option for the script</td></tr><tr><td>Fader pick-up</td><td>Soft takeover always</td><td>Prevents volume jumps; there is no <em>Jump</em> preference</td></tr><tr><td>Knob steps</td><td>Logic's relative decoding</td><td>Logic decides how far a relative knob click moves a parameter</td></tr><tr><td>Accent</td><td>Orange (127, 72, 0)</td><td>Logic gives scripts no keyboard accent setting to read</td></tr><tr><td>Modulation markers</td><td>Off</td><td>Logic sends no modulation readout to scripts</td></tr><tr><td>View and Play mode</td><td>Device and Produce at every start</td><td>The script does not remember the last view or mode</td></tr></tbody></table></div>
+<h2 id="changing-the-script-constants">Changing the script constants</h2>
+<p>For advanced use, the constants at the top of <code>config.lua</code> in <code>/Library/Audio/MIDI Device Scripts/Kartun/SMK-37 Oscuro USB.device/</code> can be edited with an administrator. Quit Logic, edit the file, save, and start Logic again.</p>
+<div class="tbl"><table><thead><tr><th>Constant</th><th>Default</th><th>Does</th></tr></thead><tbody><tr><td><code>PORT</code></td><td><code>'SMK-37 Oscuro USB'</code></td><td>The CoreMIDI endpoint name the script talks to. Change it if your keyboard enumerates another port name (for example a Bluetooth endpoint); the surface's Input and Output in Setup must use the same endpoint</td></tr><tr><td><code>SOFT_TAKEOVER</code></td><td><code>true</code></td><td><code>false</code> makes volumes jump to the fader position instead of waiting for pick-up</td></tr><tr><td><code>TICK_MS</code></td><td><code>100</code></td><td>Timer period and the script's clock step in milliseconds; 100 ms keeps the link and meters at ten updates a second</td></tr><tr><td><code>SHOW_MOD</code></td><td><code>false</code></td><td>Kept off: Logic exposes no modulation source</td></tr><tr><td><code>FEEDBACK_BUDGET</code></td><td><code>256</code></td><td>Bytes a feedback callback may send to the keyboard early; the rest waits for the timer</td></tr></tbody></table></div>
+<p>Keep the quote marks and the spelling of <code>true</code> and <code>false</code>. Reinstalling or updating the script replaces <code>config.lua</code>, so keep a copy of your changed file.</p>
+<h2 id="the-keyboard-s-own-settings">The keyboard's own settings</h2>
+<p>The keyboard sends its settings (Hints, Accent, Knob Style, Mixer Strips, Shift pad) and the script stores them; it does not change them. With <em>Settings → Display → Hints</em> off the keyboard does not show the pad names. Set the Shift pad in <strong>Globe → Physical Controls → Pads → Shift Pad</strong> (see <em>Controls that work in every view</em>).</p>
+    <p class="pager"><a href="../logic-limits/">← What Logic does not offer</a><a class="next" href="../logic-troubleshooting/">Troubleshooting →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · Oscuro DAW manual</title>
+<meta name="description" content="REAPER has no settings panel for this extension. Its settings are in a text file, oscuro_reaper.ini, in the folder Oscuro inside REAPER&#x27;s resource folder (Options → Show REAPER resource path in explorer/finder). Without the file every setting has its default. The package has a commented example, reaper/source/examples/oscuro_reaper.ini: copy it there, edit it, then run the action Oscuro: Reload settings.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23060607%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a1f%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Settings · Oscuro DAW manual">
+<meta property="og:description" content="REAPER has no settings panel for this extension. Its settings are in a text file, oscuro_reaper.ini, in the folder Oscuro inside REAPER&#x27;s resource folder (Options → Show REAPER resource path in explorer/finder). Without the file every setting has its default. The package has a commented example, reaper/source/examples/oscuro_reaper.ini: copy it there, edit it, then run the action Oscuro: Reload settings.">
+<link rel="canonical" href="https://kartun83.github.io/oscuro-firmware/daw/manual/reaper/reaper-settings/">
+<meta property="og:url" content="https://kartun83.github.io/oscuro-firmware/daw/manual/reaper/reaper-settings/">
+<meta property="og:image" content="https://kartun83.github.io/oscuro-firmware/static/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../../../static/fonts/inter-tight-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../static/fonts.css">
+<link rel="stylesheet" href="../../../../static/site.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../../../../">Oscuro<span>DAW</span></a>
+  <nav class="prod" aria-label="Products">
+    <a href="../../../../">Viroid</a>
+    <a href="../../../" aria-current="true">DAW</a>
+  </nav>
+  <nav class="desk" aria-label="Main">
+    <a href="../../../../changelog/">Changelog</a>
+    <a href="../../../../support/">Support</a>
+  </nav>
+  <a class="btn primary install" href="../../../../install/">Install</a>
+  
+  <details class="mob"><summary>Menu</summary>
+    <div class="mob-list"><p class="mob-h">Viroid</p><a href="../../../../">Overview</a><a href="../../../../sound/">Sound</a><a href="../../../../rack/">Rack</a><a href="../../../../play/">Play</a><a href="../../../../specs/">Specs</a>
+    <p class="mob-h">DAW</p><a href="../../../">DAW</a>
+    <p class="mob-h">More</p><a href="../../../../changelog/">Changelog</a><a href="../../../../support/">Support</a></div>
+  </details>
+</div></header>
+<main id="main">
+<article class="page guide manual">
+<header class="page-head"><div class="wrap">
+  <p class="kicker"><a href="../../">DAW manual</a> · <a href="../">REAPER</a> · Reference</p>
+  <h1><span class="ch-num">16</span> Settings</h1>
+  <p class="lead">REAPER has no settings panel for this extension. Its settings are in a text file, <code>oscuro_reaper.ini</code>, in the folder <code>Oscuro</code> inside REAPER's resource folder (<em>Options → Show REAPER resource path in explorer/finder</em>). Without the file every setting has its default. The package has a commented example, <code>reaper/source/examples/oscuro_reaper.ini</code>: copy it there, edit it, then run the action <em>Oscuro: Reload settings</em>.</p>
+  <p class="more"><a class="btn ghost" href="../oscuro-reaper-manual.pdf" download>Download the REAPER PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+</div></header>
+<section><div class="wrap guide-grid">
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker"><a href="../">Oscuro for REAPER</a></p><ul>
+    <li><a href="../what-you-get/">1. What the DAW builds do</a></li>
+    <li><a href="../../install/">2. Install, update, go back</a></li>
+    <li><a href="../connect/">3. Connect: USB and Bluetooth</a></li>
+    <li><a href="../reaper-setup/">4. Set up REAPER</a></li>
+    <li><a href="../screen/">5. Reading the screen</a></li>
+    <li><a href="../reaper-everywhere/">6. Controls that work in every view</a></li>
+    <li><a href="../../who-wins/">7. When the keyboard&#x27;s own pages take over</a></li>
+    <li><a href="../reaper-device/">8. Device view</a></li>
+    <li><a href="../reaper-mixer/">9. Mixer view</a></li>
+    <li><a href="../reaper-overview/">10. Overview</a></li>
+    <li><a href="../reaper-browser/">11. Browser</a></li>
+    <li><a href="../reaper-play/">12. Play and Produce</a></li>
+    <li><a href="../harmony/">13. Harmony Helper</a></li>
+    <li><a href="../../keyboard-features/">14. Scale, Chord, Arp, Note Repeat, sequencer, clock</a></li>
+    <li><a href="../reaper-workflows/">15. Shape, mix, record, browse, navigate</a></li>
+    <li><a href="./" aria-current="page">16. Settings</a></li>
+    <li><a href="../reaper-troubleshooting/">17. Troubleshooting</a></li>
+    <li><a href="../reaper-quick-reference/">18. Quick-reference card</a></li>
+    <li><a href="../glossary/">19. Glossary</a></li>
+  </ul></nav>
+  <div class="prose">
+    <h2 id="oscuro">[oscuro]</h2>
+<div class="tbl"><table><thead><tr><th>Setting</th><th>Default</th><th>Does</th></tr></thead><tbody><tr><td><code>seq_views</code></td><td>on</td><td><kbd>SEQ</kbd> cycles the views; off leaves <kbd>SEQ</kbd> to the keyboard's sequencer</td></tr><tr><td><code>soft_takeover</code></td><td>on</td><td>Faders pick the value up before they move it; off: they jump</td></tr><tr><td><code>accent</code></td><td>reaper</td><td>The screen's accent: <code>reaper</code> (teal), <code>off</code> (the keyboard's own), or <code>r, g, b</code> (0-255)</td></tr><tr><td><code>fine</code></td><td>off</td><td>256 knob steps over a range instead of 128</td></tr><tr><td><code>show_modulation</code></td><td>on</td><td>The modulation tick on the knob arcs</td></tr><tr><td><code>follow_selection</code></td><td>on</td><td>The Mixer view goes to the track selected in REAPER</td></tr><tr><td><code>pinned_page</code></td><td>on</td><td>The <em>Pinned</em> page of the parameters shown in the track's controls</td></tr><tr><td><code>auto_pages</code></td><td>on</td><td>Pages of 8 over all the FX's parameters after your own and the pinned pages</td></tr><tr><td><code>budget</code></td><td>300</td><td>Bytes to the keyboard per 0.1 s; 120 for Bluetooth. Keyboard firmware 0.91.26 or later says what it takes, and that wins</td></tr><tr><td><code>input</code>, <code>output</code></td><td>(empty)</td><td>Part of the keyboard's port names, if the automatic choice is wrong</td></tr><tr><td><code>pad_map</code></td><td>Stop, Play, Rec, Loop, Metro, Marker &lt;, Marker &gt;, Marker +</td><td>The Overview's transport pads (<em>Overview</em>)</td></tr><tr><td><code>mode</code></td><td>produce</td><td>The mode the extension starts in: <code>produce</code> or <code>play</code> (<em>Play and Produce</em>)</td></tr><tr><td><code>scene_loop</code></td><td>on</td><td>Launching a scene loops it (loop range = the region, repeat on)</td></tr><tr><td><code>launch</code></td><td>smooth</td><td>When a launched scene starts: <code>smooth</code> (at the end of the playing region, REAPER's smooth seek) or <code>now</code></td></tr><tr><td><code>new_bars</code></td><td>1</td><td>New clip's length in bars when the project has no regions or markers</td></tr><tr><td><code>device_row</code></td><td>off</td><td>The Device view's bottom pad row is the device tools (<em>Device view</em>)</td></tr><tr><td><code>device_pads</code></td><td>Preset &lt;, Preset &gt;, Bypass, Reset, Clear arm, Clear solo, Clear mute, Undo</td><td>Those 8 tools</td></tr><tr><td><code>drum_colours</code></td><td>on</td><td>Pad bank A in the drum folder's colours (<em>Controls that work in every view</em>)</td></tr></tbody></table></div>
+<h2 id="your-own-fx-pages">Your own FX pages</h2>
+<p>A section per FX, named by a part of the FX's name, then one line per page: the page's name, <code>=</code>, and up to 8 parameters by name (a part of the name is enough; case does not matter), by number (<code>#1</code> is the first parameter), or <code>-</code> for an empty knob.</p>
+<pre><code>[fx ReaComp]
+Main = Thresh, Ratio, Attack, Release, Pre-comp, Knee, Wet, Dry
+
+[fx Vital]
+Filter = Filter 1 Cutoff, Filter 1 Resonance, Filter 1 Drive, -, #120, #121</code></pre>
+<p>These pages come first. A parameter the extension cannot find leaves its knob empty and is named once in REAPER's console, so you can correct the line.</p>
+    <p class="pager"><a href="../reaper-workflows/">← Shape, mix, record, browse, navigate</a><a class="next" href="../reaper-troubleshooting/">Troubleshooting →</a></p>
+  </div>
+</div></section>
+</article>
+
+</main>
+<footer><div class="wrap foot">
+  <span class="foot-brand">Oscuro 0.91</span>
+  <span class="foot-links"><a href="../../../../install/">Install</a><a href="../../../">DAW build</a><a href="../../../../specs/">Specs</a><a href="../../../../changelog/">Changelog</a><a href="../../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../../support/">Support</a></span>
+</div>
+<div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
+</footer>
+<script src="../../../../static/site.js" defer></script>
+</body>
+</html>

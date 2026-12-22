@@ -2445,15 +2445,20 @@ function parseWith(raw, blocks) {
   for (let i = 0; i < count; i++) {
     const e = lg.slice(0x40 + i * 0x50, 0x40 + (i + 1) * 0x50);
     cipher(e, 0, 0x50, 0xffff);
-    entries.push({ index: i, type: le(e, 0, 2), crc: le(e, 4, 2), offset: le(e, 8, 4), size: le(e, 12, 4) });
+    entries.push({ index: i, name: cstr(e.subarray(0x40, 0x50)), type: le(e, 0, 2), crc: le(e, 4, 2), offset: le(e, 8, 4), size: le(e, 12, 4) });
   }
   const fl = entries.filter((e) => e.type === 0);
-  need(fl.length === 1, "The file has no flash image.");
-  const f = fl[0];
-  need(f.offset + f.size <= lg.length && f.size > 0x5000 && f.size <= VM_START_MAX, "The file's flash image is out of range.");
-  need(crc16(lg.subarray(f.offset, f.offset + f.size)) === f.crc, "The file is damaged (flash image checksum).");
+  // A combined file has the Oscuro image as `flash.bin` and, last, a stock-size verifier (what stock and Oscuro's loader read).
+  const named = fl.filter((e) => e.name === "flash.bin");
+  need(fl.length === 1 || named.length === 1, "The file has no flash image.");
+  const f = fl.length === 1 ? fl[0] : named[0], v = fl.at(-1);
+  for (const e of fl) {
+    need(e.offset + e.size <= lg.length && e.size > 0x5000 && e.size <= VM_START_MAX, "The file's flash image is out of range.");
+    need(crc16(lg.subarray(e.offset, e.offset + e.size)) === e.crc, "The file is damaged (flash image checksum).");
+  }
   const chip = cstr(h.subarray(16, 64));
-  return { name: nameOf(raw, blocks), chip, flashOffset: f.offset, flashSize: f.size, flashEntry: f.index, logical: lg,
+  return { name: nameOf(raw, blocks), chip, flashOffset: f.offset, flashSize: f.size, flashEntry: f.index, logical: lg, entries,
+    ...(fl.length > 1 ? { combined: true, verifier: { offset: v.offset, size: v.size, index: v.index } } : {}),
     appOnly: false, dataStart: f.offset + APP_BASE, dataLen: f.size - APP_BASE };
 }
 
@@ -2476,6 +2481,23 @@ function appArea(flash) {
   need(app, "The file has no app.bin.");
   need(crc16(a.subarray(APP_BASE + app.off, APP_BASE + app.off + app.size)) === le(a, app.o + 2, 2), "The file's app.bin is damaged.");
   return { a, head, app };
+}
+
+// The Oscuro app.bin inside a complete image (first-install .fwsc): the combined file's flash.bin, or an old split file's
+// type-201 target.bin; never the stock-size verifier. For a keyboard that already runs Oscuro, which updates its app only.
+function appFromImage(pkg) {
+  need(/^SMK-37 (?:Elite|Pro)_901$/.test(pkg.name), "This is not a complete Oscuro image for the SMK-37.");
+  const e = pkg.combined ? pkg.entries[pkg.flashEntry] : pkg.entries.find((x) => x.type === 201 && x.name === "target.bin");
+  need(e && e.offset + e.size <= pkg.logical.length && e.size > 0x5000, "The complete image has no Oscuro image inside.");
+  const { a, app } = appArea(pkg.logical.slice(e.offset, e.offset + e.size));
+  return a.slice(APP_BASE + app.off, APP_BASE + app.off + app.size);
+}
+
+// appFromImage of a picked file, or null when the file is not a complete SMK-37 image (the caller goes the normal way).
+function completeImageApp(raw) {
+  let p;
+  try { p = parsePackage(raw); } catch { return null; }
+  return /^SMK-37 (?:Elite|Pro)_901$/.test(p.name) ? appFromImage(p) : null;
 }
 
 // A 015 Starrykey package has room for 20 name characters, one short: the keyboard's full name starts with the file's.
@@ -2637,6 +2659,7 @@ function buildKeysmith(stockRaw, appBin, { anyModel = false } = {}) {
   refuseFM1App(appBin);
   const p = parsePackage(stockRaw);
   need(!isFM1({ text: p.name }), FM1_UPDATE_PROBLEM);
+  need(!p.combined, "That is a complete Oscuro image, not M-Vave's own firmware file.");
   need(anyModel || stockFile(p.name), `That file is for the ${p.name || "unknown device"}; this needs M-Vave's file for the SMK-37 Elite, SMK-37 Pro, MKE-P37 or Starrykey 37 Play.`);
   need(appBin.length > 0x100 && appBin.length <= MAX_APP, "That Oscuro file does not look like an Oscuro app.bin.");
   const flash = p.logical.slice(p.flashOffset, p.flashOffset + p.flashSize);
@@ -2984,7 +3007,7 @@ async function recover({ connect, sleep }, raw, say = () => {}, { anyModel = fal
   return writeStage({ connect, sleep }, link, pkg, say);
 }
 
-return { crc16, cipher, VM_START_MAX, logical, PackageError, parsePackage, MAX_APP, growApp, sameName, KEYSMITH_NAME, OSCURO_ID, isFM1, isOscuro, deviceModel, FM1_UPDATE_PROBLEM, FM1_MAX_APP, FM1_APP_NAME, fm1VersionOk, FM1_CAPS_QUERY, fm1UpdateCapable, STOCK_MODELS, stockFile, modelProblem, updaterModelOk, buildKeysmith, APP_MODEL, APP_SLOT, appUpdate, imageEngines, pack7, unpack7, IDENTITY_QUERY, TRIGGER, parseIdentity, parseRequest, answer, UpdateError, SCAN_SEND_GAP_MS, sendGate, identify, install, HANDOFF_REQUEST, parseHandoffReply, HANDOFF_PROBLEMS, isOversize, settings, recover };
+return { crc16, cipher, VM_START_MAX, logical, unlogical, markersFor, PackageError, parsePackage, appFromImage, completeImageApp, MAX_APP, growApp, sameName, KEYSMITH_NAME, OSCURO_ID, isFM1, isOscuro, deviceModel, FM1_UPDATE_PROBLEM, FM1_MAX_APP, FM1_APP_NAME, fm1VersionOk, FM1_CAPS_QUERY, fm1UpdateCapable, STOCK_MODELS, stockFile, modelProblem, updaterModelOk, buildKeysmith, APP_MODEL, APP_SLOT, appUpdate, imageEngines, pack7, unpack7, IDENTITY_QUERY, TRIGGER, parseIdentity, parseRequest, answer, UpdateError, SCAN_SEND_GAP_MS, sendGate, identify, install, HANDOFF_REQUEST, parseHandoffReply, HANDOFF_PROBLEMS, isOversize, settings, recover };
 })();
 const A = (() => {
 // installer/userarea.mjs — the keyboard's patch memory ("user area", USRFLASH)
@@ -3177,7 +3200,7 @@ class DiagError extends Error {}
 
 const DIAG_READ = 0x40, DIAG_DATA = 0x41, ACK = 0x7e, CHUNK = 64;
 const WATCH_MS = 5000;          // < 11.9 s: the cycle counters wrap at 2^32 cycles (360 MHz)
-const DIAG_MAGIC = 0x4744534b, DIAG_LAYOUT = 10, HEADER = 64;
+const DIAG_MAGIC = 0x4744534b, DIAG_LAYOUT = 11, HEADER = 64;
 // live.c 'result', in order (the same list as tools/ks_report.py; tools/test_ks_report.py checks it).
 const RESULT_KEYS = ["magic", "stage", "error", "exit_reason", "elapsed_us", "lines", "passes", "events",
   "key_events", "enc_events", "btn_events", "ui_actions", "log_count", "log_dropped",
@@ -3207,7 +3230,8 @@ const RESULT_KEYS = ["magic", "stage", "error", "exit_reason", "elapsed_us", "li
   "audio_prof_osc_flash", "audio_prof_osc_sram", "audio_prof_filter", "audio_prof_passes",
   "gov_parts", "gov_cross", "gov_self", "gov_shed", "gov_floor_grants", "gov_limit_min", "gov_voices_max",
   "gov_cost_us_max", "gov_cpv16_0", "gov_cpv16_1", "gov_cpv16_2",
-  "app_step_max_harmony_tick", "app_step_max_quiet", "app_step_max_prepare", "app_step_max_switch", "app_step_max_globals", "app_step_max_system", "app_step_max_synth", "app_step_max_usb", "app_step_max_power", "app_step_max_mix", "app_step_max_fx", "app_step_max_assign", "app_step_max_padpatch", "app_step_max_harmony", "app_step_max_calib", "app_step_max_save"];
+  "app_step_max_harmony_tick", "app_step_max_quiet", "app_step_max_prepare", "app_step_max_switch", "app_step_max_globals", "app_step_max_system", "app_step_max_synth", "app_step_max_usb", "app_step_max_power", "app_step_max_mix", "app_step_max_fx", "app_step_max_assign", "app_step_max_padpatch", "app_step_max_harmony", "app_step_max_calib", "app_step_max_save",
+  "art_rx", "art_unknown"];
 const PHASES = ["pass", "drain", "ui_model", "lvgl", "usb", "app", "flash", "patch"];   // live.c PH_*
 const PHASE_WHAT = { pass: "the key-scan pass body", drain: "handling UI/key events", ui_model: "building screen contents",
   lvgl: "drawing the screen", usb: "USB/updater service", app: "settings/app tick", flash: "flash read/write",
@@ -3960,7 +3984,11 @@ async function connect() {
   const hit = await probeAll((link) => U.identify(link, 2));
   return hit ? hit.link : null;
 }
-const transport = { connect, sleep: (ms) => new Promise((r) => setTimeout(r, ms)), report: () => lastScan.join("; ") };
+// Brave (Chromium) has been seen listing the keyboard's port, accepting the query and delivering no reply on macOS, while Firefox
+// and the OS's own MIDI got the same reply. Said only when every probed port stayed silent.
+const braveNote = () => navigator.brave && lastScan.length && lastScan.every((l) => l.endsWith("no answer"))
+  ? " Brave can list the port and still receive nothing: quit Brave completely (Cmd+Q) and try again, or use Firefox, Chrome or Edge." : "";
+const transport = { connect, sleep: (ms) => new Promise((r) => setTimeout(r, ms)), report: () => lastScan.join("; ") + braveNote() };
 
 // The Bank list of the Patch tab: one entry per bank the keyboard reports (one when it
 // reports none); the choice is kept while the count stays the same.
@@ -3989,7 +4017,7 @@ $("p-bank").addEventListener("change", () => { bnameTouched = false; syncBankNam
 async function connectKeysmith() {
   const hit = await probeAll((link) => P.caps(link));
   if (hit) return { link: hit.link, dev: hit.result };
-  throw new A.AreaError("No keyboard running Oscuro answered. Check the cable, close other MIDI apps, and update Oscuro if it is older than 0.7.");
+  throw new A.AreaError("No keyboard running Oscuro answered. Check the cable, close other MIDI apps, and update Oscuro if it is older than 0.7." + braveNote());
 }
 
 // ---- the keyboard's screen ------------------------------------------------------------------
@@ -4300,6 +4328,12 @@ $("b-revert").addEventListener("click", async () => {
   if (!kb || kb.kind === "none") await task("Checking keyboard", () => check());
   if (U.isFM1(kb?.id) && FM1_BUNDLE) return fm1Run(true);
   if (U.isFM1(kb?.id) && FM1_ROLLBACK) return fm1PublicRollback();
+  if (kb?.kind === "keysmith") {   // a complete image over a keyboard already on Oscuro: update the app inside it (what Install Oscuro does)
+    let app = null, failed = false;
+    await task("Reading the file", async () => { try { app = U.completeImageApp(await bytes($("r-stock").files[0])); } catch (e) { failed = true; throw e; } });
+    if (failed) return;
+    if (app) return install(async () => U.appUpdate(app), { engines: U.imageEngines(app), toOscuro: true });
+  }
   if (kb?.area && kb.area.state !== A.STATE.FOREIGN &&
       !confirm("The patch memory doesn't hold M-Vave's data now. M-Vave's firmware won't bring it back: restore your backup first under Patch memory. Go back anyway?"))
     return;

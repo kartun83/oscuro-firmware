@@ -45,16 +45,18 @@
   <p class="kicker"><a href="../">DAW manual</a> · The surface</p>
   <h1>When the keyboard&#x27;s own pages take over</h1>
   <p class="lead">The script owns the knobs, faders, pad bank B and a few buttons. The rest stays the keyboard's, and while you use one of the keyboard's own pages it borrows the knobs and <kbd>Left</kbd> / <kbd>Right</kbd> back. You never have to disconnect the script to change a keyboard setting.</p>
-  <p class="more"><a class="btn ghost" href="../bitwig/oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.5 MB</span> <a class="btn ghost" href="../live/oscuro-live-manual.pdf" download>Download the Live PDF</a> <span class="note">PDF, 0.5 MB</span> <a class="btn ghost" href="../flstudio/oscuro-flstudio-manual.pdf" download>Download the FL Studio PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
+  <p class="more"><a class="btn ghost" href="../bitwig/oscuro-bitwig-manual.pdf" download>Download the Bitwig PDF</a> <span class="note">PDF, 0.5 MB</span> <a class="btn ghost" href="../live/oscuro-live-manual.pdf" download>Download the Live PDF</a> <span class="note">PDF, 0.5 MB</span> <a class="btn ghost" href="../flstudio/oscuro-flstudio-manual.pdf" download>Download the FL Studio PDF</a> <span class="note">PDF, 0.4 MB</span> <a class="btn ghost" href="../logic/oscuro-logic-manual.pdf" download>Download the Logic PDF</a> <span class="note">PDF, 0.4 MB</span> <a class="btn ghost" href="../reaper/oscuro-reaper-manual.pdf" download>Download the REAPER PDF</a> <span class="note">PDF, 0.4 MB</span> </p>
 </div></header>
 <section><div class="wrap guide-grid">
-  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker">Two books</p><ul>
+  <nav class="guide-nav" aria-label="Manual chapters"><p class="kicker">Five books</p><ul>
     <li><a href="../bitwig/">Oscuro for Bitwig Studio</a></li>
     <li><a href="../live/">Oscuro for Ableton Live</a></li>
     <li><a href="../flstudio/">Oscuro for FL Studio</a></li>
+    <li><a href="../logic/">Oscuro for Logic Pro</a></li>
+    <li><a href="../reaper/">Oscuro for REAPER</a></li>
   </ul></nav>
   <div class="prose">
-    <p class="callout">This chapter is the same in both books: <a href="../bitwig/">Oscuro for Bitwig Studio</a> <a href="../live/">Oscuro for Ableton Live</a> <a href="../flstudio/">Oscuro for FL Studio</a></p>
+    <p class="callout">This chapter is the same in every book: <a href="../bitwig/">Oscuro for Bitwig Studio</a> <a href="../live/">Oscuro for Ableton Live</a> <a href="../flstudio/">Oscuro for FL Studio</a> <a href="../logic/">Oscuro for Logic Pro</a> <a href="../reaper/">Oscuro for REAPER</a></p>
     <h2 id="buttons-that-always-stay-the-keyboard-s">Buttons that always stay the keyboard's</h2>
 <p><kbd>Globe</kbd> (settings), <kbd>PATCH</kbd> (Harmony Helper), <kbd>ARP</kbd>, <kbd>SCALE</kbd>, <kbd>CHORD</kbd>, <kbd>NOTE REPEAT</kbd>, <kbd>Oct+</kbd> / <kbd>Oct-</kbd>, <kbd>Knob Bank</kbd>, <kbd>Fader Bank</kbd>, <kbd>BT</kbd>, <kbd>PARA</kbd> and <kbd>FX</kbd> keep their own functions in a DAW session. The keys, pad bank A and the wheels keep playing MIDI.</p>
 <h2 id="who-gets-the-knobs-and-left-right">Who gets the knobs and Left / Right</h2>
@@ -64,7 +66,7 @@
 <h2 id="the-harmony-helper-and-the-screen">The Harmony Helper and the screen</h2>
 <p>While the Harmony Helper is on, its screen replaces the DAW view. Its pads are pad bank A, so pad bank B still controls tracks. Hold <kbd>PATCH</kbd> to switch it off; the DAW view returns. See <em>Harmony Helper</em>.</p>
 <h2 id="seq-and-the-keyboard-s-sequencer">SEQ and the keyboard's sequencer</h2>
-<p>In a DAW session <kbd>SEQ</kbd> changes the screen view, and <kbd>SEQ PLAY</kbd> / <kbd>SEQ REC</kbd> drive the DAW's transport. If you would rather use the keyboard's step sequencer with <kbd>SEQ</kbd>, give <kbd>SEQ</kbd> back to the keyboard in the script's settings (Bitwig: preference <em>SEQ button → Firmware sequencer</em>; Live: <code>seq_views: False</code> in <code>user_settings.py</code>; FL Studio: <code>seq_views: False</code> in <code>oscfl_settings.py</code>). The views then stay on <strong>Device</strong> (only <kbd>SEQ</kbd> changes them), and <kbd>SEQ PLAY</kbd> / <kbd>SEQ REC</kbd> still belong to the DAW.</p>
+<p>In a DAW session <kbd>SEQ</kbd> changes the screen view, and <kbd>SEQ PLAY</kbd> / <kbd>SEQ REC</kbd> drive the DAW's transport. If you would rather use the keyboard's step sequencer with <kbd>SEQ</kbd>, give <kbd>SEQ</kbd> back to the keyboard in the script's settings (Bitwig: preference <em>SEQ button → Firmware sequencer</em>; Live: <code>seq_views: False</code> in <code>user_settings.py</code>; FL Studio: <code>seq_views: False</code> in <code>oscfl_settings.py</code>). The views then stay on <strong>Device</strong> (only <kbd>SEQ</kbd> changes them), and <kbd>SEQ PLAY</kbd> / <kbd>SEQ REC</kbd> still belong to the DAW. The Logic Pro script has no such setting: <kbd>SEQ</kbd> always changes the screen views.</p>
 <p>The Harmony Helper's <strong>Memory</strong> page is the one exception for <kbd>SEQ PLAY</kbd>: there it starts and stops the replay of your stored chords on the keyboard, even in a DAW session.</p>
   </div>
 </div></section>
@@ -72,7 +74,7 @@
 
 </main>
 <footer><div class="wrap foot">
-  <span class="foot-brand">Oscuro 0.90</span>
+  <span class="foot-brand">Oscuro 0.91</span>
   <span class="foot-links"><a href="../../../install/">Install</a><a href="../../">DAW build</a><a href="../../../specs/">Specs</a><a href="../../../changelog/">Changelog</a><a href="../../../legal/">License</a><a href="https://github.com/kartun83/oscuro-firmware/issues">Report a bug</a><a href="../../../support/">Support</a></span>
 </div>
 <div class="wrap"><p class="fine">Oscuro is independent firmware for hardware its author owns. It is not affiliated with or endorsed by M-Vave, Access Music or any other maker whose products are named. Flashing firmware is at your own risk; a recovery path exists.</p></div>
