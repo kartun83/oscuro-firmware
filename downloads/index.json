@@ -865,40 +865,40 @@
    "label": "Bitwig Studio",
    "build": "0.91.37",
    "file": "scripts/oscuro-bitwig-script-0.91.37.zip",
-   "size": 528998,
-   "sha256": "d2843bcb5961d33b4b712d4700ed3f745580e03e9e4687ce2bc2a906908dbbb1"
+   "size": 591085,
+   "sha256": "0984f8fec57c6ef2a39769440e3172804f898aa868ae7c9d052ca50add9dc307"
   },
   {
    "daw": "ableton",
    "label": "Ableton Live",
    "build": "0.91.37",
    "file": "scripts/oscuro-ableton-script-0.91.37.zip",
-   "size": 520208,
-   "sha256": "8be9740e100036d47eb406aa1d7211c9c0c225eba0b1b26c82b52d5536f3ffb9"
+   "size": 578644,
+   "sha256": "67913b0af93f3d8a5f1e340cd7dda15aef5874e1534187329c5b5cd8976cf141"
   },
   {
    "daw": "flstudio",
    "label": "FL Studio",
    "build": "0.91.37",
    "file": "scripts/oscuro-flstudio-script-0.91.37.zip",
-   "size": 439177,
-   "sha256": "ce01d38eac9a2728fe40b97529e09bd3ad905cf7576d24f8a9623febfd484289"
+   "size": 439639,
+   "sha256": "b8f01a264f2ebd1725844c7dbbc4452d4bc7d4f8820b65401a5970c5fce70faa"
   },
   {
    "daw": "logic",
    "label": "Logic Pro",
    "build": "0.91.37",
    "file": "scripts/oscuro-logic-script-0.91.37.zip",
-   "size": 465418,
-   "sha256": "d2fb133f1e3f9d17746d0511a91dbdda0cbd4267258462fc63a1245d346ace30"
+   "size": 465587,
+   "sha256": "3e05b002340ae41246152b9f3308ef0e93a069e4703bbc4a2e38d5e4590fb94b"
   },
   {
    "daw": "reaper",
    "label": "REAPER",
    "build": "0.91.37",
    "file": "scripts/oscuro-reaper-script-0.91.37.zip",
-   "size": 807659,
-   "sha256": "d77e8c2dfad898fe7e5155a70a65cecda816930bbbaba7440fdd9a6efb491e36"
+   "size": 807758,
+   "sha256": "8f0e73137323435995211f771a1590842f9504190b83574cc9427d718be1d3d3"
   }
  ],
  "banks_zip": {
@@ -1445,32 +1445,32 @@
   },
   "script-bitwig": {
    "file": "latest/oscuro-bitwig-script.zip",
-   "size": 528998,
-   "sha256": "d2843bcb5961d33b4b712d4700ed3f745580e03e9e4687ce2bc2a906908dbbb1",
+   "size": 591085,
+   "sha256": "0984f8fec57c6ef2a39769440e3172804f898aa868ae7c9d052ca50add9dc307",
    "build": "0.91.37"
   },
   "script-ableton": {
    "file": "latest/oscuro-ableton-script.zip",
-   "size": 520208,
-   "sha256": "8be9740e100036d47eb406aa1d7211c9c0c225eba0b1b26c82b52d5536f3ffb9",
+   "size": 578644,
+   "sha256": "67913b0af93f3d8a5f1e340cd7dda15aef5874e1534187329c5b5cd8976cf141",
    "build": "0.91.37"
   },
   "script-flstudio": {
    "file": "latest/oscuro-flstudio-script.zip",
-   "size": 439177,
-   "sha256": "ce01d38eac9a2728fe40b97529e09bd3ad905cf7576d24f8a9623febfd484289",
+   "size": 439639,
+   "sha256": "b8f01a264f2ebd1725844c7dbbc4452d4bc7d4f8820b65401a5970c5fce70faa",
    "build": "0.91.37"
   },
   "script-logic": {
    "file": "latest/oscuro-logic-script.zip",
-   "size": 465418,
-   "sha256": "d2fb133f1e3f9d17746d0511a91dbdda0cbd4267258462fc63a1245d346ace30",
+   "size": 465587,
+   "sha256": "3e05b002340ae41246152b9f3308ef0e93a069e4703bbc4a2e38d5e4590fb94b",
    "build": "0.91.37"
   },
   "script-reaper": {
    "file": "latest/oscuro-reaper-script.zip",
-   "size": 807659,
-   "sha256": "d77e8c2dfad898fe7e5155a70a65cecda816930bbbaba7440fdd9a6efb491e36",
+   "size": 807758,
+   "sha256": "8f0e73137323435995211f771a1590842f9504190b83574cc9427d718be1d3d3",
    "build": "0.91.37"
   }
  }
