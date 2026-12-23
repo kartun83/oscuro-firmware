@@ -25,8 +25,8 @@
    },
    "bundle": {
     "file": "oscuro-0.91-viroid-ti-rack.zip",
-    "size": 2066343,
-    "sha256": "a001e79404162536e87a6720a928e4ab1dc083df4d4e04c3e5a8e21b16743d92"
+    "size": 3406002,
+    "sha256": "5f9dd3ca63a59360d0d7dac44340491bc08f358fec65db9ea14ebed36236d8bb"
    }
   },
   {
@@ -54,8 +54,8 @@
    },
    "bundle": {
     "file": "oscuro-0.91-retrowave.zip",
-    "size": 1982286,
-    "sha256": "3d98739890adb21bee6c2269d6fe0809271137cb52e86e83114026d497e2af63"
+    "size": 3288221,
+    "sha256": "b360d9979a9c46c3cd0a399f7bcd52d796b2e25764119cf3fcfd89a9bcc2e169"
    }
   },
   {
@@ -83,8 +83,8 @@
    },
    "bundle": {
     "file": "oscuro-0.91-daw-bluetooth.zip",
-    "size": 2026346,
-    "sha256": "268a3ee8ea402d45f361f7c16674571f0ea1edef15e014a75cec5fdf7a4e09d1"
+    "size": 3354842,
+    "sha256": "9035bcfdae84224c794358a49cafec5632d030deacfc974c6722f1f70e30fd00"
    }
   },
   {
@@ -112,8 +112,8 @@
    },
    "bundle": {
     "file": "oscuro-0.91-phosphor.zip",
-    "size": 2003349,
-    "sha256": "5b78186af59638a4a1c707c6f6caff3d73654726ba07053036ca11d0eeecda13"
+    "size": 3324075,
+    "sha256": "35cb69475c5d1b6d54eb955badd472f28a26d681e3427f511301fac21bcb40c2"
    }
   },
   {
@@ -141,8 +141,8 @@
    },
    "bundle": {
     "file": "oscuro-0.91-tympanika.zip",
-    "size": 1905083,
-    "sha256": "a4f92887f48d6354d1e0c9b716c3554e2ccee8719d34da263d7cbdce26b34d51"
+    "size": 3174439,
+    "sha256": "aba17c6d69e482f030b273a177b227838c1f913e444199a809db035c77033462"
    }
   },
   {
@@ -164,8 +164,8 @@
    },
    "bundle": {
     "file": "oscuro-0.91-viroid-ti-rack-fm1.zip",
-    "size": 2021546,
-    "sha256": "70120ead8fd808d0767c76c7331bad6c08a9ed89232e91c348084642fcdeb7a8"
+    "size": 2021759,
+    "sha256": "26b761eaf78d5d306d89f8265bfca1f4c26edd59204468c5ada7efbfc582f7a0"
    }
   },
   {
@@ -193,8 +193,8 @@
    },
    "bundle": {
     "file": "oscuro-0.90-daw-bluetooth.zip",
-    "size": 2055096,
-    "sha256": "519f1f93edc8309f3bc763acae0748c6f64bd4045a25f55750396ab2c9e44542"
+    "size": 3399611,
+    "sha256": "3bd7dd704da98ccc8060bbce1196eb4bcef1e628d4e5f6ab24401c9881568a5c"
    }
   },
   {
@@ -216,8 +216,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-viroid-ti-rack.zip",
-    "size": 2079829,
-    "sha256": "9979b7c10581a303e67c29f2fec8ff1cce5cde485f3c85d1330a3713f6e8133a"
+    "size": 2080052,
+    "sha256": "8a6ba944e582c3c6935d1134da3a58e650324bf73a4c8dc22d4a7e05d1edb374"
    }
   },
   {
@@ -239,8 +239,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-retrowave.zip",
-    "size": 2002218,
-    "sha256": "6c3dff26b9cfd80de0e09af48bebbff05ea978491a2db1035088473d904f3a9c"
+    "size": 2002440,
+    "sha256": "5981dbaf5a1c35f9d541eb9ad646d1d970a47f92998229ae4dad81f071ac0691"
    }
   },
   {
@@ -262,8 +262,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-daw.zip",
-    "size": 1955343,
-    "sha256": "0560d68a4970abb1c7e4d53678eb60c9e40cd1db3fd6db0201fe30c1b731e646"
+    "size": 1955566,
+    "sha256": "3f1d9e53b635cf4ef8dfa0195f2a296adf389c93510d2fb320c90f9344fdb0e3"
    }
   },
   {
@@ -285,8 +285,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-daw-bluetooth.zip",
-    "size": 2038229,
-    "sha256": "9a7354b0a092e36d6f359aefa084e5287a726d4d14b9c16d814f99df5cd205f2"
+    "size": 2038453,
+    "sha256": "570e576250b553df750923e4dbe07185577d1cf675766814868c95330ad055e8"
    }
   },
   {
@@ -308,8 +308,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-phosphor.zip",
-    "size": 2019943,
-    "sha256": "3a936260fe87cdbc677611f7a0215b18a2bdd40611dc62b02dfa90ef0b2cf079"
+    "size": 2020164,
+    "sha256": "641a35f67deb75c8de3f9d7a042c6fb8f9922f1cde06ec00b95aaf3a4279ef8b"
    }
   },
   {
@@ -331,8 +331,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-tympanika.zip",
-    "size": 1916689,
-    "sha256": "534aa52ae94e94af5592392731e40ecb8fd960f2aab67b52fb9a746d07bfc0b2"
+    "size": 1916913,
+    "sha256": "dfb514e80c93d61b57cfefab6f0945207022f7dc16c0af5591f0c9f3f3f00308"
    }
   },
   {
@@ -354,8 +354,8 @@
    },
    "bundle": {
     "file": "oscuro-0.89-viroid-ti-rack-fm1.zip",
-    "size": 2037083,
-    "sha256": "64e35ca5c59c365b5c2bdd0ddf77e05cce621287ed6cdd40b444367de7a14f3b"
+    "size": 2037296,
+    "sha256": "f90108104ade7158725ed80fc0fef8a8498195510c13628383bb1096d3fdcc3b"
    }
   },
   {
@@ -377,8 +377,8 @@
    },
    "bundle": {
     "file": "oscuro-0.88-viroid-ti-rack.zip",
-    "size": 2061890,
-    "sha256": "0715bd55fdc0d509439cebad3edace1230aec66d9782a283273574f0b6714681"
+    "size": 2062113,
+    "sha256": "2299859b4fbc53a67f6670cc2eb358dd3ff9c8f51f9886ddeed38ede7d1a9303"
    }
   },
   {
@@ -400,8 +400,8 @@
    },
    "bundle": {
     "file": "oscuro-0.88-daw.zip",
-    "size": 1949084,
-    "sha256": "b9781ca9728cb660d82518d342d9b1dd014b38f964c282b26cc817b59312a2c0"
+    "size": 1949307,
+    "sha256": "0ed1628577e01f8fbc4128a2492a72f421dfee5ad1c9f25214a056d2192d0341"
    }
   },
   {
@@ -423,8 +423,8 @@
    },
    "bundle": {
     "file": "oscuro-0.88-daw-bluetooth.zip",
-    "size": 2031980,
-    "sha256": "1b34785ae535cffc457415bf633916b0bb19b2f034e1d738ddd3f165d7b597af"
+    "size": 2032204,
+    "sha256": "37118fbcefd3e8e3988e3d698e55edf4cf4b9b5aab24b2b8572112bce0017848"
    }
   },
   {
@@ -446,8 +446,8 @@
    },
    "bundle": {
     "file": "oscuro-0.88-phosphor.zip",
-    "size": 2012132,
-    "sha256": "eefecc54814635fc4a3c6cc96f4ed7182ed6381f8fd691d74724f682f7aef07c"
+    "size": 2012353,
+    "sha256": "96916e92fd2b7f5fc67a5f5ad4fbdeb0454955871578ec316649222233d2ebda"
    }
   },
   {
@@ -469,8 +469,8 @@
    },
    "bundle": {
     "file": "oscuro-0.88-tympanika.zip",
-    "size": 1911730,
-    "sha256": "e577e9fac845f656726afb578b3f64dfbf2ef4aaef3405f3b1837a7265baa87c"
+    "size": 1911954,
+    "sha256": "d0d90d6f81c9a0923f1813f399c1bf274f0accd010899f7e0b9e8b2d51a5e22d"
    }
   },
   {
@@ -492,8 +492,8 @@
    },
    "bundle": {
     "file": "oscuro-0.88-viroid-ti-rack-fm1.zip",
-    "size": 2013626,
-    "sha256": "631ff3c68e231669556a1edc9bab42102c94f2d04a88d70f2fb43ffd214b1bd8"
+    "size": 2013838,
+    "sha256": "bcd48ac1fd200f886533d43387250550804372a60b4f4caadb9e1b8d3ea8209e"
    }
   },
   {
@@ -515,8 +515,8 @@
    },
    "bundle": {
     "file": "oscuro-0.87-viroid-ti-rack.zip",
-    "size": 2043984,
-    "sha256": "75709f5d405eaae0a86c0f31e1165fb594ade62123672e1fc9d6895f690685aa"
+    "size": 2044207,
+    "sha256": "9fb8346fb656181fd36fe7cda140ae2960df7c9567e3c882ce4943d299f94f00"
    }
   },
   {
@@ -538,8 +538,8 @@
    },
    "bundle": {
     "file": "oscuro-0.87-retrowave.zip",
-    "size": 1981761,
-    "sha256": "27a0eb9ee68cf15aa328db173a99000ea29ae91d473aa1e9485521ce5a0c5d23"
+    "size": 1981982,
+    "sha256": "47e81c972527a5052f848917c3bb2590ae41a4aeba26b39826288f51dde3aca9"
    }
   },
   {
@@ -561,8 +561,8 @@
    },
    "bundle": {
     "file": "oscuro-0.87-daw.zip",
-    "size": 1935320,
-    "sha256": "fce7668d1267b6aee22fb508659835aa2b24b5dbc87ea9b680a742230a7a8515"
+    "size": 1935543,
+    "sha256": "f1105c2701234940cb53575ab9fe24a171012b8ef476b899961b4603d89b2ecd"
    }
   },
   {
@@ -584,8 +584,8 @@
    },
    "bundle": {
     "file": "oscuro-0.87-viroid-ti-rack-fm1.zip",
-    "size": 2015381,
-    "sha256": "4ef5a1c78435b71590c05c4713ab569f800af26f36e8407f8434d1188b885b64"
+    "size": 2015594,
+    "sha256": "9bd2e5d1473838f8739d9a949c8803c6a6cd0e7efbf51e601994272526a6256f"
    }
   },
   {
@@ -607,8 +607,8 @@
    },
    "bundle": {
     "file": "oscuro-0.84-viroid-ti-rack.zip",
-    "size": 1375562,
-    "sha256": "81d14eb6a6e4ab0c87d1ed5c94b9c88fa891509080bbd03f3a95a4808034fa47"
+    "size": 1375783,
+    "sha256": "dee3254c76cff444622e0a3527489b5a74a3f1f90a934f1dc50f5267ef000d76"
    }
   }
  ],

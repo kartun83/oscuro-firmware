@@ -4564,6 +4564,8 @@ const fetchHosted = async (item) => {
 const fillInput = (id, files) => { const dt = new DataTransfer(); files.forEach((f) => dt.items.add(f)); $(id).files = dt.files; $(id).dispatchEvent(new Event("change")); };
 const relLabel = (r) => r.show_build ? r.build : r.version;
 const sizeKb = (n) => `${Math.round(n / 1024)} KB`;
+// The complete image for a keyboard (id: the parsed identity, or nothing before a check). A Pro only ever gets the image built from the Pro's own M-Vave file.
+const fwscFor = (release, id) => (id?.model === "SMK-37 Pro" ? release?.fwsc_pro : release?.fwsc);
 
 async function hostedInit() {
   if (!HOSTED) return;
@@ -4577,22 +4579,23 @@ async function hostedInit() {
     // only the builds for the identified board are listed; before a check, all of them
     const boardOf = (x) => /-fm1$/.test(x.variant) ? "fm1" : "smk";
     const mine = () => { const b = !kb?.id ? null : U.isFM1(kb.id) ? "fm1" : "smk"; return releases.filter((x) => !b || boardOf(x) === b); };
-    // a Pro keyboard gets the image built from the Pro's own M-Vave file (fwsc_pro), every other one the Elite image
-    const fwscOf = (x) => (x && /^SMK-37 Pro_/.test(kb?.id || "") && x.fwsc_pro) || x?.fwsc;
+    const fwscOf = (x) => fwscFor(x, kb?.id);
     let listed = null;
     const fillVariants = () => {
       const key = mine().map((x) => x.variant).join();
       if (key === listed) return;
       listed = key;
-      const keep = $("rel-variant").value, list = [...new Map(mine().map((x) => [x.variant, x.label]))];
+      const keep = $("rel-variant").value, keepVersion = $("rel-version").value, list = [...new Map(mine().map((x) => [x.variant, x.label]))];
       $("rel-variant").innerHTML = list.map(([v, l]) => `<option value="${v}">${l}</option>`).join("");
       if (list.some(([v]) => v === keep)) $("rel-variant").value = keep;
-      versionList();
+      // looking at the keyboard can drop the other boards' builds from the list; the chosen version stays chosen
+      versionList($("rel-variant").value === keep ? keepVersion : "");
     };
     const versions = () => mine().filter((x) => x.variant === $("rel-variant").value);
     const pick = () => versions().find((x) => x.version === $("rel-version").value);
-    const versionList = () => {
+    const versionList = (keepVersion) => {
       $("rel-version").innerHTML = versions().map((x, i) => `<option value="${x.version}">${relLabel(x)}${i === 0 ? " (latest)" : ""}</option>`).join("");
+      if (versions().some((x) => x.version === keepVersion)) $("rel-version").value = keepVersion;
       choose();
     };
     let fullReady = false;                       // the chosen release's files were fetched
@@ -4615,7 +4618,7 @@ async function hostedInit() {
         syncFull();
       } catch (e) { $("rel-note").textContent = e.message; }
     }
-    $("rel-variant").addEventListener("change", versionList);
+    $("rel-variant").addEventListener("change", () => versionList());
     new MutationObserver(fillVariants).observe($("k-build"), { childList: true, characterData: true, subtree: true });
     $("rel-version").addEventListener("change", choose);
     // the file boxes and the old Install button stay in the page, hidden: the two buttons above drive them
@@ -4633,9 +4636,13 @@ async function hostedInit() {
     });
     $("rel-install").addEventListener("click", async () => {
       if (!acksOk()) return acksNag();
-      const rel = pick();
-      if (!confirm(`This writes ${rel.label} ${fwscOf(rel).build || relLabel(rel)} to the keyboard and restarts it. Keep it plugged in until it restarts. Continue?`)) return;
-      install(async () => bytes(await fetchHosted(fwscOf(rel))));
+      // which image to send depends on the board, so look at the keyboard before choosing
+      if (!kb || kb.kind === "none") await task("Checking keyboard", () => check());
+      if (!kb?.id) return;
+      const rel = pick(), image = fwscOf(rel);
+      if (!image) return show(null, 0, `${rel.label} ${relLabel(rel)} has no complete image for the ${kb.id.model}. Nothing was sent.`, "bad");
+      if (!confirm(`This writes ${rel.label} ${image.build || relLabel(rel)} for the ${kb.id.model} to the keyboard and restarts it. Keep it plugged in until it restarts. Continue?`)) return;
+      install(async () => bytes(await fetchHosted(image)));
     });
     $("rel").hidden = false;
     fillVariants();
